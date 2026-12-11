@@ -1,17 +1,14 @@
 {
- "id": "20261211-172220-complet-cible-partiel",
- "date": "2026-12-11T16:25:13.912Z",
- "date_locale": "2026-12-11T17:25:13+01:00",
+ "id": "20261211-172801-complet",
+ "date": "2026-12-11T16:47:19.729Z",
+ "date_locale": "2026-12-11T17:47:19+01:00",
  "niveau": "complet",
- "pages": "/conseils,/contact,/services",
- "etapes": [
-  "mesures",
-  "ecran"
- ],
+ "pages": "toutes",
+ "etapes": "toutes",
  "version": "1",
  "echecs": 0,
- "aRegarder": 9,
- "nonLances": 0,
+ "aRegarder": 15,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }
