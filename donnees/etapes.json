@@ -1,0 +1,16 @@
+{
+  "vente": [
+    { "n": "1", "titre": "Estimation", "texte": "Nous évaluons votre bien et vous donnons sa valeur. Gratuit et sans engagement." },
+    { "n": "2", "titre": "Mise en valeur", "texte": "Description soignée, photos et vidéos du bien." },
+    { "n": "3", "titre": "Diffusion", "texte": "Annonce sur Immoweb et sur notre compte Instagram." },
+    { "n": "4", "titre": "Visites et offres", "texte": "Nous organisons les visites et vous transmettons chaque offre." },
+    { "n": "5", "titre": "Compromis", "texte": "Rédigé par l'agence, avec ses conditions suspensives." },
+    { "n": "6", "titre": "Acte et clés", "texte": "Signature chez le notaire, puis remise des clés." }
+  ],
+  "conciergerie": [
+    "Coordination des interventions",
+    "Suivi des travaux et de l'entretien",
+    "Visites de contrôle",
+    "Changements d'occupants"
+  ]
+}

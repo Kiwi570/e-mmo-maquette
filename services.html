@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Services : vendre, louer, gérer · E-mmo</title>
+<meta name="description" content="Vente, location, estimation, gestion locative, conciergerie immobilière et conseils : les six métiers d&#39;E-mmo à Bruxelles.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://e-mmo-maquette.vercel.app/services">
+<style>:root{--fond:#EEEDE8;--texte:#1F2B40;--voile-fond:#1F2B40;--ouverture-fond:#1F2B40;--menu-fond:#1F2B40}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEEDE8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="E-mmo">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Services : vendre, louer, gérer · E-mmo">
+<meta property="og:description" content="Vente, location, estimation, gestion locative, conciergerie immobilière et conseils : les six métiers d&#39;E-mmo à Bruxelles.">
+<meta property="og:url" content="https://e-mmo-maquette.vercel.app/services">
+<meta property="og:image" content="https://e-mmo-maquette.vercel.app/assets/partage/services-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les services d&#39;E-mmo : un trousseau de clés sur une pierre bleue">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"E-mmo","url":"https://e-mmo-maquette.vercel.app/","telephone":"+32486139259","email":"info@e-mmo.be","address":{"@type":"PostalAddress","streetAddress":"Rue du Luxembourg 16b","postalCode":"1000","addressLocality":"Bruxelles","addressCountry":"BE"},"areaServed":"Bruxelles et environs","sameAs":["https://www.instagram.com/emmo_real_estate/","https://www.immoweb.be/fr/agence/e-mmo/3945568"],"description":"Agence immobilière agréée IPI (n° 509.893) à Bruxelles : vente, location, estimation, gestion locative, conseils et conciergerie immobilière."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><svg class="voile-maison" viewBox="0 0 40 40" width="56" height="56" aria-hidden="true"><path d="M4 19 L20 5 L36 19 M10 14 V35 H30 V14 M17 35 V26 H23 V35"/></svg><span data-voile-libelle>Services</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-maison" viewBox="0 0 40 40" width="72" height="72" data-ouverture-objet aria-hidden="true"><path class="om-toit" d="M4 19 L20 5 L36 19"/><path class="om-murs" d="M10 14 V35 H30 V14"/><path class="om-porte" d="M17 35 V26 H23 V35"/></svg>
+  <p class="ouverture-nom"><img src="/assets/images/logo-clair.svg" alt="" width="260" height="72"></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Agence immobilière · Bruxelles</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="E-mmo" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="122" height="34">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services" aria-current="page">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services" aria-current="page">Services</a></li><li style="--i:2"><a href="/honoraires" class="menu-lien" data-libelle="Honoraires">Honoraires</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+32486139259">Appeler +32 486 13 92 59</a> <a class="bouton bouton--clair" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouv ouv-services ecran" id="debut">
+  <div class="ps-tete">
+    <div>
+      <p class="surtitre page-anime">Services</p>
+      <h1 class="page-titre"><span class="page-ligne"><span>Six métiers,</span></span><span class="page-ligne"><span><em>une seule porte.</em></span></span></h1>
+    </div>
+    <div class="ps-cote">
+      <p class="page-anime masque-ecran-bas">Vendre, louer, faire estimer, faire gérer, entretenir, investir : à Bruxelles et dans ses environs, E-mmo vous accompagne à chaque étape.</p>
+      <p class="page-anime ouv-info" data-info-cle><span class="pastille" aria-hidden="true"></span>Estimation gratuite et sans engagement</p>
+      <p class="page-anime"><a href="/contact?sujet=estimation" class="bouton" data-libelle="Contact" data-action-principale>Demander une estimation</a></p>
+    </div>
+  </div>
+  <nav class="ps-onglets page-anime" aria-label="Les métiers de l&#39;agence">
+    <a href="#vendre">Vendre et estimer</a><a href="#louer">Louer</a><a href="#gerer">Gérer</a><a href="#investir">Investir</a>
+  </nav>
+  <figure class="media ps-bandeau" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:72% 50%;--cadrage-mobile:72% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cles-mobile-640.webp 640w, /assets/images/grok/cles-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/cles-1280.webp" srcset="/assets/images/grok/cles-640.webp 640w, /assets/images/grok/cles-1280.webp 1280w, /assets/images/grok/cles-1920.webp 1920w" sizes="100vw" alt="Un trousseau de clés anciennes et modernes posé sur une pierre bleue" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="sv-vendre" id="vendre">
+  <div class="sv-texte">
+    <p class="surtitre">Vendre et estimer</p>
+    <h2 data-anime="lignes">Vendre, sans rien laisser au hasard.</h2>
+    <p data-anime>Nous décrivons, photographions et filmons votre bien, puis le diffusons sur Immoweb et sur Instagram. Visites, offres, compromis, acte : nous restons à vos côtés jusqu&#39;à la remise des clés.</p>
+    <ul class="liste-traits" data-anime="cascade">
+      <li>Description, photos et vidéos du bien</li><li>Annonce sur Immoweb et sur Instagram</li><li>Compromis rédigé par l&#39;agence : 180 € HTVA</li><li>Renseignement urbanistique offert si la vente se fait</li>
+    </ul>
+    <p class="prix-ligne"><span class="grand-prix" data-prix>Forfait HTVA</span><span class="petit">Commission de vente au forfait</span></p>
+  </div>
+  <div class="sv-vendre-visuels">
+    <figure class="media sv-media-large" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/main-cles-1168.webp" srcset="/assets/images/grok/main-cles-480.webp 480w, /assets/images/grok/main-cles-640.webp 640w, /assets/images/grok/main-cles-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Une clé sur un porte-clés en cuir, tendue d&#39;une main à l&#39;autre" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="sv-estimer" id="estimer">
+      <figure class="media sv-media-petit" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metre-1168.webp" srcset="/assets/images/grok/metre-480.webp 480w, /assets/images/grok/metre-640.webp 640w, /assets/images/grok/metre-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 18vw" alt="Un mètre pliant de menuisier à demi déplié sur un parquet clair" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div>
+        <h3>Estimer d&#39;abord</h3>
+        <p>Connaître la valeur de votre bien avant de décider : l&#39;estimation est gratuite et sans engagement.</p>
+        <p class="grand-prix grand-prix--petit" data-prix>0 €</p>
+        <span class="metre" data-effet="metre" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i></span>
+        <p><a href="/contact?sujet=estimation" class="lien-fleche" data-libelle="Contact">Demander mon estimation</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sv-louer fond-pierre" id="louer">
+  <figure class="media sv-louer-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/cartons-1168.webp" srcset="/assets/images/grok/cartons-480.webp 480w, /assets/images/grok/cartons-640.webp 640w, /assets/images/grok/cartons-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 34vw" alt="Trois cartons de déménagement empilés contre un mur blanc, une plante posée dessus" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="sv-texte">
+    <p class="surtitre">Louer</p>
+    <h2 data-anime="lignes">Trouver le bon locataire.</h2>
+    <p data-anime>Appartements, maisons, bureaux : nous mettons votre bien en location, organisons les visites, puis rédigeons et enregistrons le bail.</p>
+    <p class="puces" data-anime="cascade"><span>Appartements</span><span>Maisons</span><span>Bureaux</span></p>
+    <div class="sv-louer-prix">
+      <div><p class="petit">Mission de location</p><p class="grand-prix" data-prix>1 mois de loyer</p><p class="petit">HTVA : la commission égale le premier loyer</p></div>
+      <div><p class="petit">Bail rédigé et enregistré</p><p class="grand-prix grand-prix--petit" data-prix>100 € HTVA</p></div>
+    </div>
+    <p><a href="/honoraires#calcul" class="lien-fleche" data-libelle="Honoraires">Calculer la commission</a></p>
+  </div>
+  <div class="serrure" data-effet="cle-tourne"><svg class="serrure-svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="76" height="100" rx="10" class="serrure-plaque"/><circle cx="60" cy="52" r="9" class="serrure-trou"/><path d="M55 58 h10 l4 24 h-18 z" class="serrure-trou"/><g class="serrure-cle"><circle cx="60" cy="52" r="15" class="serrure-anneau"/><rect x="57" y="62" width="6" height="40" rx="2" class="serrure-tige"/><rect x="63" y="88" width="9" height="5" class="serrure-tige"/><rect x="63" y="96" width="6" height="5" class="serrure-tige"/></g></svg></div>
+</section>
+<section class="sv-gerer fond-marine" id="gerer">
+  <div class="sv-gerer-tete">
+    <p class="surtitre">Gestion locative et conciergerie</p>
+    <h2 data-anime="lignes">Votre bien loué, suivi à votre place.</h2>
+    <p data-anime>La gestion locative s&#39;adresse aux propriétaires qui veulent louer sans s&#39;en occuper. La conciergerie immobilière prend soin du bien lui-même, qu&#39;il soit loué ou temporairement inoccupé.</p>
+  </div>
+  <ol class="missions" data-anime="cascade" data-visuel>
+    <li class="mission"><span class="mission-n" aria-hidden="true">01</span><h3>Coordination des interventions</h3><p>Un artisan à faire venir, un accès à organiser : nous coordonnons.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">02</span><h3>Suivi des travaux et de l&#39;entretien</h3><p>Les travaux avancent, l&#39;entretien est fait : nous suivons.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">03</span><h3>Visites de contrôle</h3><p>Nous passons voir le bien, loué ou vide.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">04</span><h3>Changements d&#39;occupants</h3><p>Un départ, une arrivée : nous vous assistons.</p></li>
+  </ol>
+</section>
+<section class="sv-investir" id="investir">
+  <div class="sv-texte">
+    <p class="surtitre">Investir et se faire conseiller</p>
+    <h2 data-anime="lignes">Commencer petit, voir loin.</h2>
+    <p data-anime>Consultations, analyses du marché et tendances : nous conseillons les acheteurs et les investisseurs. Dans un article de mars 2025, l&#39;agence passe en revue les pistes pour un budget restreint :</p>
+    <p><a href="/conseils" class="lien-fleche" data-libelle="Conseils">Lire les conseils</a></p>
+  </div>
+  <ul class="pistes" data-anime="cascade" data-visuel>
+    <li>Box de garage</li><li>Places de parking</li><li>Kots</li><li>Biens à rénover</li><li>Zones moins chères</li><li>Co-investissement</li>
+  </ul>
+</section>
+<section class="bande-fin fond-pierre" id="fin">
+  <div>
+    <h2 data-anime="mots">Une question sur votre bien ?</h2>
+    <p>Un appel suffit pour savoir ce que nous pouvons faire.</p>
+  </div>
+  <p class="bande-fin-actions">
+    <a class="bouton bouton--contour" href="tel:+32486139259">+32 486 13 92 59</a>
+    <a href="/contact" class="bouton" data-libelle="Contact">Nous contacter</a>
+  </p>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="E-mmo" width="180" height="50">
+      <p>Vendre, louer, faire gérer à Bruxelles et dans ses environs.</p>
+    </div>
+    <div>
+      <p><strong>Nous joindre</strong></p>
+      <p>Rue du Luxembourg 16b, 1000 Bruxelles<br><a href="tel:+32486139259">+32 486 13 92 59</a><br><a href="mailto:info@e-mmo.be">info@e-mmo.be</a></p>
+      <p><a href="https://wa.me/32486139259" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/emmo_real_estate/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.immoweb.be/fr/agence/e-mmo/3945568" target="_blank" rel="noopener">Immoweb</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services" aria-current="page">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-ipi"><p>Agent immobilier agréé IPI n° 509.893 (Belgique), soumis au Code de déontologie de l&#39;IPI. Responsabilité civile professionnelle : AXA Belgium SA, police n° 730.390.160.</p></div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de travail : formulaires simulés, aucune donnée n&#39;est envoyée.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32486139259">Appeler</a>
+  <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+</div>
+</body>
+</html>

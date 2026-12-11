@@ -1,0 +1,131 @@
+{
+  "client": "E-mmo",
+  "activite": "immobilier",
+  "direction": "La maison bruxelloise",
+  "date": "2026-12-11T15:16:34.935Z",
+  "images": [
+    {
+      "nom": "grok/ouverture",
+      "fichier": "ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture, à droite du titre",
+      "role": "ouverture",
+      "format": "1:1",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Close-up of an antique brass key inserted in the lock of a dark green painted wooden front door, the door slightly ajar with warm golden light spilling through the gap, cool blue dusk light outside, carved wood panels and a brass door knob, nobody, square composition. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cles",
+      "fichier": "cles.jpg",
+      "page": "services",
+      "emplacement": "Services · bandeau d'ouverture sous le titre",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Top-down view of a ring of assorted old brass and modern steel keys lying on a pale grey-blue honed stone surface with fine fossil specks, soft even daylight, the keys placed in the right third, large calm empty stone on the left, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/signature",
+      "fichier": "signature.jpg",
+      "page": "honoraires",
+      "emplacement": "Honoraires · ouverture, à côté du prix",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A black fountain pen resting diagonally on a blank sheet of thick cream paper on a pale stone desk, a small round brass desk stamp beside it, soft window light from the left, nothing written on the paper, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/journaux",
+      "fichier": "journaux.jpg",
+      "page": "conseils",
+      "emplacement": "Conseils · ouverture",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Neatly folded newspapers seen from a low angle so no text is readable, a closed notebook with a pencil and a cup of black coffee on a pale stone window ledge, soft morning light, objects on the right half, calm empty stone on the left, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/boite-outils",
+      "fichier": "boite-outils.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · propriétaires bailleurs (aussi Services · gérer)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "An open wooden toolbox with a few well-used tools, a spirit level and a roll of masking tape on a light oak parquet floor against a plain white wall, soft daylight, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cartons",
+      "fichier": "cartons.jpg",
+      "page": "services",
+      "emplacement": "Services · louer",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Three plain cardboard moving boxes stacked against a plain white wall on a light oak floor, a small green houseplant on top, warm afternoon light, no writing on the boxes, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/main-cles",
+      "fichier": "main-cles.jpg",
+      "page": "services",
+      "emplacement": "Services · vendre",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of a single house key on a minimal leather fob being handed from one hand to another, warm side light, dark background, very shallow depth of field, only hands and wrists visible. Landscape composition, aspect ratio 3:2. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/metre",
+      "fichier": "metre.jpg",
+      "page": "services",
+      "emplacement": "Services · estimer",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A yellow wooden folding carpenter's rule half unfolded in a zigzag on a light oak floor, soft daylight, minimal composition, no readable numbers in focus, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/tableau-cles",
+      "fichier": "tableau-cles.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable · en tête de page",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "A simple oak key board on a pale plaster wall with a row of brass hooks, every hook holding a single key except one empty hook in the middle, soft daylight, the board on the right half, calm empty wall on the left, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial interior and architecture photography, calm, warm and trustworthy mood, palette of pale grey stone, deep navy blue, brick red touches and warm brass, soft warm dusk light, tactile painted wood, brass, pale bluestone and thick paper, set in a quiet nineteenth-century townhouse, close detail only on late autumn, realistic materials and textures, true-to-life colours, 35mm lens, subtle depth of field, clean composition with generous negative space, photorealistic. No property presented as a real listing, no famous skyline or landmark, no for-sale sign, no agency sign, no readable document, no price, no visible face. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

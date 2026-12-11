@@ -1,0 +1,15 @@
+{
+  "nom": "E-mmo",
+  "adresse": "https://e-mmo-maquette.vercel.app",
+  "siteActuel": "www.e-mmo.be",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "services", "honoraires", "conseils", "contact"],
+  "actionEntete": { "page": "contact", "params": "sujet=estimation" },
+  "couleurs": { "fond": "#EEEDE8", "texte": "#1F2B40", "voile": "#1F2B40", "theme": "#EEEDE8", "ouverture": "#1F2B40", "menu": "#1F2B40" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "+32 486 13 92 59", "telephoneLien": "+32486139259", "whatsapp": "https://wa.me/32486139259", "email": "info@e-mmo.be", "adresse": "Rue du Luxembourg 16b, 1000 Bruxelles", "instagram": "https://www.instagram.com/emmo_real_estate/", "immoweb": "https://www.immoweb.be/fr/agence/e-mmo/3945568" },
+  "polices": ["/assets/fonts/gloock-400.woff2", "/assets/fonts/schibsted-400.woff2"],
+  "imagePartage": "grok/ouverture-1280.webp",
+  "curseur": false
+}

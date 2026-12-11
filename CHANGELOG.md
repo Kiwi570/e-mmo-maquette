@@ -1,0 +1,13 @@
+# Journal des versions · E-mmo maquette
+
+## v1 · 11 décembre 2026
+
+Première version, direction « La maison bruxelloise ».
+
+- **Accueil** : ouverture avec la clé dans la porte verte (la photo respire, un reflet chaud bouge) ; **la maison** : une façade bruxelloise dessinée au crépuscule, sept ouvertures qui s'allument au toucher ou au clic, chacune avec un métier et son vrai prix (vente au forfait, estimation gratuite, location pour un mois de loyer HTVA, bail 100 € HTVA, gestion, conciergerie, conseils) ; la porte s'ouvre sur le contact ; une vente en six étapes avec une clé qui avance sur un trait ; propriétaires bailleurs avec les quatre missions de conciergerie cochées ; agrément IPI et assurance AXA avec un cachet qui se pose ; nos biens sur Immoweb avec deux affiches qui se collent ; les trois derniers conseils ; appel final avec la maison du logo qui se dessine.
+- **Services** : grand titre puis bandeau du trousseau ; vendre et estimer (mètre qui se déplie), louer (clé qui tourne dans la serrure), gestion et conciergerie, investir avec un petit budget ; bande de fin.
+- **Honoraires** : « 0 € » en très grand ; la grille tarifaire réelle en ticket qui s'imprime ; calcul de la commission de location (HTVA, TVA 21 %, TVA comprise, illustratif) ; renseignement urbanistique offert avec un tampon.
+- **Conseils** : la Une (dernier article), 11 articles filtrables par sujet (filtre gardé dans l'adresse), signés Angelique Liakos.
+- **Contact** : plan schématique dessiné avec un point qui pulse, formulaire simulé prérempli selon le bouton d'origine, coordonnées, agrément.
+- **404** : « Ce bien n'est plus sur le marché », tableau à clés au crochet vide.
+- Commun : logo vectorisé, en-tête et menu, transitions en deux battants de porte, intro de 2,3 s (la maison du logo se trace puis glisse vers la page), pied de page avec les mentions IPI, images de partage par page.

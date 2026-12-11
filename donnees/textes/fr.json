@@ -1,0 +1,340 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Estimer mon bien",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de travail : formulaires simulés, aucune donnée n'est envoyée.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Agence immobilière · Bruxelles",
+    "piedPhrase": "Vendre, louer, faire gérer à Bruxelles et dans ses environs.",
+    "piedContact": "Nous joindre",
+    "ipi": "Agent immobilier agréé IPI n° 509.893 (Belgique), soumis au Code de déontologie de l'IPI. Responsabilité civile professionnelle : AXA Belgium SA, police n° 730.390.160.",
+    "legal": "Mentions légales · Politique de confidentialité : à compléter",
+    "voirBiens": "Voir nos biens",
+    "nouvelOnglet": "(s'ouvre dans un nouvel onglet)"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "E-mmo : agence immobilière agréée IPI à Bruxelles",
+      "description": "Vendre, louer, estimer, faire gérer votre bien à Bruxelles avec une agence agréée IPI. Estimation gratuite et sans engagement.",
+      "nav": "Accueil",
+      "partageAlt": "E-mmo, agence immobilière à Bruxelles : une clé dans la serrure d'une porte verte",
+      "accroche": "Votre bien, entre de bonnes mains"
+    },
+    "services": {
+      "titre": "Services : vendre, louer, gérer · E-mmo",
+      "description": "Vente, location, estimation, gestion locative, conciergerie immobilière et conseils : les six métiers d'E-mmo à Bruxelles.",
+      "nav": "Services",
+      "partageAlt": "Les services d'E-mmo : un trousseau de clés sur une pierre bleue",
+      "accroche": "Six métiers, une seule porte"
+    },
+    "honoraires": {
+      "titre": "Honoraires : la grille tarifaire d'E-mmo",
+      "description": "Estimation gratuite, bail rédigé et enregistré 100 € HTVA, compromis 180 € HTVA, location : un mois de loyer HTVA. Tous les honoraires d'E-mmo.",
+      "nav": "Honoraires",
+      "partageAlt": "Les honoraires d'E-mmo : estimation gratuite",
+      "accroche": "Des honoraires écrits noir sur blanc"
+    },
+    "conseils": {
+      "titre": "Conseils immobiliers à Bruxelles · E-mmo",
+      "description": "Acheter, louer, investir à Bruxelles : les articles de l'agence E-mmo sur les règles et le marché.",
+      "nav": "Conseils",
+      "partageAlt": "Les conseils d'E-mmo : journaux et carnet sur un rebord de pierre",
+      "accroche": "Les conseils de l'agence"
+    },
+    "contact": {
+      "titre": "Contact et estimation · E-mmo, Bruxelles",
+      "description": "Rue du Luxembourg 16b, 1000 Bruxelles. +32 486 13 92 59, info@e-mmo.be. Demandez votre estimation gratuite.",
+      "nav": "Contact",
+      "partageAlt": "Contacter E-mmo, Rue du Luxembourg 16b à Bruxelles",
+      "accroche": "Poussez la porte"
+    },
+    "404": {
+      "titre": "Page introuvable · E-mmo",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Ce bien n'est plus sur le marché"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Agence immobilière agréée IPI · Bruxelles",
+      "titre1": "Votre bien,",
+      "titre2": "entre de",
+      "titre3": "bonnes mains.",
+      "texte": "Vendre, louer, faire estimer ou gérer votre bien à Bruxelles et dans ses environs, avec une agence qui vous répond directement.",
+      "action": "Estimer mon bien",
+      "info": "Estimation gratuite et sans engagement",
+      "alt": "Une clé de laiton dans la serrure d'une porte verte entrouverte, lumière chaude du soir"
+    },
+    "maison": {
+      "surtitre": "Une maison, six métiers",
+      "titre": "Allumez la maison.",
+      "texte": "Chaque fenêtre, un métier de l'agence et ce qu'il coûte.",
+      "aideSouris": "Cliquez sur une fenêtre, ou sur la porte.",
+      "aideToucher": "Touchez une fenêtre, ou la porte.",
+      "region": "La maison E-mmo : une fenêtre par métier",
+      "affiche": "À VENDRE",
+      "afficheLouer": "À LOUER"
+    },
+    "etapes": {
+      "surtitre": "Vendre avec E-mmo",
+      "titre": "De l'estimation à la remise des clés.",
+      "texte": "Six étapes, un seul interlocuteur.",
+      "lien": "Le détail de la vente"
+    },
+    "bailleurs": {
+      "surtitre": "Propriétaires bailleurs",
+      "titre": "Louer sans s'en occuper.",
+      "texte": "Nous trouvons le locataire, rédigeons et enregistrons le bail, puis gérons le bien et ce qui s'y passe.",
+      "prixLibelle": "Mise en location",
+      "prix": "1 mois de loyer",
+      "prixNote": "HTVA, une seule fois",
+      "listeTitre": "La conciergerie immobilière s'occupe de :",
+      "alt": "Une caisse à outils en bois ouverte, un niveau et un rouleau de ruban de masquage",
+      "lien": "La gestion en détail"
+    },
+    "confiance": {
+      "surtitre": "Agréée et assurée",
+      "titre": "Un agent immobilier, au sens de la loi.",
+      "texte": "En Belgique, le titre d'agent immobilier est protégé : seul un professionnel agréé par l'Institut professionnel des agents immobiliers (IPI) peut le porter.",
+      "ipiLibelle": "Agrément IPI",
+      "ipi": "509.893",
+      "axaLibelle": "RC professionnelle AXA Belgium",
+      "axa": "730.390.160",
+      "codeLibelle": "Code de déontologie",
+      "code": "IPI",
+      "cachet": "Agréé IPI"
+    },
+    "biens": {
+      "surtitre": "À vendre, à louer",
+      "titre": "Nos biens sont sur Immoweb.",
+      "texte": "Appartements, maisons, bureaux, terrains : toutes nos annonces, avec photos et vidéos, sont publiées sur notre page Immoweb et sur Instagram.",
+      "immoweb": "Nos annonces sur Immoweb",
+      "instagram": "Suivre @emmo_real_estate",
+      "affiche1": "À VENDRE",
+      "affiche2": "À LOUER"
+    },
+    "conseils": {
+      "surtitre": "Conseils",
+      "titre": "Ce qui change, expliqué simplement.",
+      "lien": "Tous les conseils"
+    },
+    "fin": {
+      "titre": "Parlons de votre bien.",
+      "texte": "Une question, une estimation, un bien à mettre en location : appelez, écrivez sur WhatsApp ou passez Rue du Luxembourg.",
+      "action": "Demander mon estimation",
+      "whatsapp": "Écrire sur WhatsApp"
+    }
+  },
+  "introuvable": {
+    "titre": "Ce bien n'est plus sur le marché.",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Les clés sont peut-être déjà ailleurs.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Un tableau à clés : un crochet vide au milieu d'une rangée de clés"
+  },
+  "services": {
+    "surtitre": "Services",
+    "titre1": "Six métiers,",
+    "titre2": "une seule porte.",
+    "texte": "Vendre, louer, faire estimer, faire gérer, entretenir, investir : à Bruxelles et dans ses environs, E-mmo vous accompagne à chaque étape.",
+    "info": "Estimation gratuite et sans engagement",
+    "action": "Demander une estimation",
+    "alt": "Un trousseau de clés anciennes et modernes posé sur une pierre bleue",
+    "onglets": "Les métiers de l'agence",
+    "oVendre": "Vendre et estimer",
+    "oLouer": "Louer",
+    "oGerer": "Gérer",
+    "oInvestir": "Investir",
+    "vendre": {
+      "surtitre": "Vendre et estimer",
+      "titre": "Vendre, sans rien laisser au hasard.",
+      "texte": "Nous décrivons, photographions et filmons votre bien, puis le diffusons sur Immoweb et sur Instagram. Visites, offres, compromis, acte : nous restons à vos côtés jusqu'à la remise des clés.",
+      "l1": "Description, photos et vidéos du bien",
+      "l2": "Annonce sur Immoweb et sur Instagram",
+      "l3": "Compromis rédigé par l'agence : 180 € HTVA",
+      "l4": "Renseignement urbanistique offert si la vente se fait",
+      "prix": "Forfait HTVA",
+      "prixNote": "Commission de vente au forfait",
+      "alt": "Une clé sur un porte-clés en cuir, tendue d'une main à l'autre",
+      "estimerTitre": "Estimer d'abord",
+      "estimerTexte": "Connaître la valeur de votre bien avant de décider : l'estimation est gratuite et sans engagement.",
+      "estimerPrix": "0 €",
+      "estimerLien": "Demander mon estimation",
+      "metreAlt": "Un mètre pliant de menuisier à demi déplié sur un parquet clair"
+    },
+    "louer": {
+      "surtitre": "Louer",
+      "titre": "Trouver le bon locataire.",
+      "texte": "Appartements, maisons, bureaux : nous mettons votre bien en location, organisons les visites, puis rédigeons et enregistrons le bail.",
+      "t1": "Appartements",
+      "t2": "Maisons",
+      "t3": "Bureaux",
+      "prixLibelle": "Mission de location",
+      "prix": "1 mois de loyer",
+      "prixNote": "HTVA : la commission égale le premier loyer",
+      "bailLibelle": "Bail rédigé et enregistré",
+      "bail": "100 € HTVA",
+      "alt": "Trois cartons de déménagement empilés contre un mur blanc, une plante posée dessus",
+      "lien": "Calculer la commission"
+    },
+    "gerer": {
+      "surtitre": "Gestion locative et conciergerie",
+      "titre": "Votre bien loué, suivi à votre place.",
+      "texte": "La gestion locative s'adresse aux propriétaires qui veulent louer sans s'en occuper. La conciergerie immobilière prend soin du bien lui-même, qu'il soit loué ou temporairement inoccupé.",
+      "m1": "Coordination des interventions",
+      "m1t": "Un artisan à faire venir, un accès à organiser : nous coordonnons.",
+      "m2": "Suivi des travaux et de l'entretien",
+      "m2t": "Les travaux avancent, l'entretien est fait : nous suivons.",
+      "m3": "Visites de contrôle",
+      "m3t": "Nous passons voir le bien, loué ou vide.",
+      "m4": "Changements d'occupants",
+      "m4t": "Un départ, une arrivée : nous vous assistons."
+    },
+    "investir": {
+      "surtitre": "Investir et se faire conseiller",
+      "titre": "Commencer petit, voir loin.",
+      "texte": "Consultations, analyses du marché et tendances : nous conseillons les acheteurs et les investisseurs. Dans un article de mars 2025, l'agence passe en revue les pistes pour un budget restreint :",
+      "p1": "Box de garage",
+      "p2": "Places de parking",
+      "p3": "Kots",
+      "p4": "Biens à rénover",
+      "p5": "Zones moins chères",
+      "p6": "Co-investissement",
+      "lien": "Lire les conseils"
+    },
+    "fin": {
+      "titre": "Une question sur votre bien ?",
+      "texte": "Un appel suffit pour savoir ce que nous pouvons faire.",
+      "action": "Nous contacter"
+    }
+  },
+  "honoraires": {
+    "surtitre": "Honoraires",
+    "prix": "0 €",
+    "titre1": "L'estimation",
+    "titre2": "de votre bien.",
+    "texte": "Gratuite et sans engagement. Et tous nos honoraires sont écrits ici, noir sur blanc.",
+    "info": "Prix hors TVA (HTVA) : la TVA belge est de 21 %.",
+    "action": "Demander une estimation",
+    "alt": "Un stylo plume posé sur une feuille épaisse, un tampon de laiton à côté",
+    "grille": {
+      "surtitre": "La grille",
+      "titre": "Ce que coûte chaque mission.",
+      "l1": "Estimation",
+      "p1": "Gratuite",
+      "n1": "Sans engagement",
+      "l2": "Rédaction du bail et enregistrement",
+      "p2": "100 € HTVA",
+      "n2": "121 € TVA comprise",
+      "l3": "Rédaction du compromis",
+      "p3": "180 € HTVA",
+      "n3": "217,80 € TVA comprise",
+      "l4": "Mission de location",
+      "p4": "1 mois de loyer",
+      "n4": "HTVA : la commission égale le premier loyer",
+      "l5": "Mission de vente",
+      "p5": "Forfait HTVA",
+      "n5": "Montant donné par l'agence pour votre bien",
+      "ticket": "E-MMO · Grille tarifaire"
+    },
+    "calcul": {
+      "surtitre": "Mission de location",
+      "titre": "Votre commission, calculée.",
+      "texte": "La commission de location égale le premier loyer, hors TVA. Entrez le loyer mensuel :",
+      "libelle": "Loyer mensuel (€)",
+      "exemple": "Valeur de départ : 1 321 €, le loyer moyen à Bruxelles en 2024 cité dans un article de l'agence.",
+      "htva": "Commission HTVA",
+      "tva": "TVA 21 %",
+      "tvac": "Commission TVA comprise",
+      "note": "Calcul illustratif : le montant exact figure dans votre mandat."
+    },
+    "offert": {
+      "surtitre": "Offert",
+      "titre": "Le renseignement urbanistique, pour vous.",
+      "texte": "Quand la vente se fait avec E-mmo, la demande de renseignement urbanistique est offerte.",
+      "tampon": "Offert"
+    },
+    "fin": {
+      "titre": "Le forfait de vente pour votre bien ?",
+      "texte": "Il dépend du bien : demandez-le directement à l'agence.",
+      "action": "Demander le forfait"
+    }
+  },
+  "conseils": {
+    "surtitre": "Conseils",
+    "titre1": "Les conseils",
+    "titre2": "de l'agence.",
+    "texte": "Acheter, louer, investir à Bruxelles : les règles qui changent et le marché, expliqués par Angelique Liakos pour E-mmo.",
+    "info": "11 articles, du 31 mai 2024 au 13 août 2025",
+    "action": "Lire le dernier article",
+    "alt": "Des journaux pliés, un carnet et un café sur un rebord de pierre, lumière du matin",
+    "une": "À la une",
+    "liste": {
+      "surtitre": "Tous les articles",
+      "titre": "Par sujet.",
+      "filtres": "Filtrer les articles par sujet",
+      "vide": "Aucun article dans ce sujet pour l'instant.",
+      "nombre": "articles"
+    },
+    "question": {
+      "titre": "Votre question n'est pas ici ?",
+      "texte": "Posez-la directement à l'agence : par téléphone, par WhatsApp ou par e-mail.",
+      "action": "Poser ma question"
+    }
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre1": "Poussez",
+    "titre2": "la porte.",
+    "texte": "Rue du Luxembourg 16b, 1000 Bruxelles, à deux pas de la place du Luxembourg.",
+    "info": "+32 486 13 92 59 · info@e-mmo.be",
+    "action": "Écrire à l'agence",
+    "carteAlt": "Plan schématique : l'agence, Rue du Luxembourg 16b",
+    "carteRue": "Rue du Luxembourg",
+    "cartePlace": "Place du Luxembourg",
+    "carteAgence": "E-mmo · 16b",
+    "form": {
+      "titre": "Votre demande.",
+      "texte": "Estimation, vente, location, gestion : dites-nous l'essentiel, l'agence vous répond.",
+      "nom": "Nom",
+      "prenom": "Prénom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "sujet": "Votre demande",
+      "sEstimation": "Estimation gratuite",
+      "sVente": "Vendre",
+      "sLocation": "Louer",
+      "sGestion": "Gestion locative",
+      "sConciergerie": "Conciergerie",
+      "sQuestion": "Une question",
+      "adresseBien": "Adresse du bien (si vous en avez un)",
+      "message": "Message",
+      "donnees": "Vos données servent seulement à répondre à votre demande. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+      "envoyer": "Envoyer",
+      "obligatoire": "Champ obligatoire"
+    },
+    "coord": {
+      "titre": "Autrement",
+      "tel": "Téléphone",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "instagram": "Instagram",
+      "immoweb": "Nos annonces",
+      "adresse": "Adresse"
+    },
+    "ipi": {
+      "titre": "Une agence agréée.",
+      "texte": "Agent immobilier agréé IPI n° 509.893 (Belgique), soumis au Code de déontologie de l'IPI. Responsabilité civile professionnelle : AXA Belgium SA, police n° 730.390.160."
+    }
+  }
+}

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Honoraires : la grille tarifaire d&#39;E-mmo</title>
+<meta name="description" content="Estimation gratuite, bail rédigé et enregistré 100 € HTVA, compromis 180 € HTVA, location : un mois de loyer HTVA. Tous les honoraires d&#39;E-mmo.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://e-mmo-maquette.vercel.app/honoraires">
+<style>:root{--fond:#EEEDE8;--texte:#1F2B40;--voile-fond:#1F2B40;--ouverture-fond:#1F2B40;--menu-fond:#1F2B40}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEEDE8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="E-mmo">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Honoraires : la grille tarifaire d&#39;E-mmo">
+<meta property="og:description" content="Estimation gratuite, bail rédigé et enregistré 100 € HTVA, compromis 180 € HTVA, location : un mois de loyer HTVA. Tous les honoraires d&#39;E-mmo.">
+<meta property="og:url" content="https://e-mmo-maquette.vercel.app/honoraires">
+<meta property="og:image" content="https://e-mmo-maquette.vercel.app/assets/partage/honoraires-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les honoraires d&#39;E-mmo : estimation gratuite">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"E-mmo","url":"https://e-mmo-maquette.vercel.app/","telephone":"+32486139259","email":"info@e-mmo.be","address":{"@type":"PostalAddress","streetAddress":"Rue du Luxembourg 16b","postalCode":"1000","addressLocality":"Bruxelles","addressCountry":"BE"},"areaServed":"Bruxelles et environs","sameAs":["https://www.instagram.com/emmo_real_estate/","https://www.immoweb.be/fr/agence/e-mmo/3945568"],"description":"Agence immobilière agréée IPI (n° 509.893) à Bruxelles : vente, location, estimation, gestion locative, conseils et conciergerie immobilière."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><svg class="voile-maison" viewBox="0 0 40 40" width="56" height="56" aria-hidden="true"><path d="M4 19 L20 5 L36 19 M10 14 V35 H30 V14 M17 35 V26 H23 V35"/></svg><span data-voile-libelle>Honoraires</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-maison" viewBox="0 0 40 40" width="72" height="72" data-ouverture-objet aria-hidden="true"><path class="om-toit" d="M4 19 L20 5 L36 19"/><path class="om-murs" d="M10 14 V35 H30 V14"/><path class="om-porte" d="M17 35 V26 H23 V35"/></svg>
+  <p class="ouverture-nom"><img src="/assets/images/logo-clair.svg" alt="" width="260" height="72"></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Agence immobilière · Bruxelles</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="E-mmo" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="122" height="34">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires" aria-current="page">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/honoraires" class="menu-lien" data-libelle="Honoraires" aria-current="page">Honoraires</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+32486139259">Appeler +32 486 13 92 59</a> <a class="bouton bouton--clair" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouv ouv-honoraires ecran" id="debut">
+  <div class="ph-texte">
+    <p class="surtitre page-anime">Honoraires</p>
+    <p class="ph-prix page-anime" data-prix aria-hidden="true">0 €</p>
+    <h1 class="page-titre"><span class="page-ligne"><span>L&#39;estimation</span></span><span class="page-ligne"><span>de votre bien.</span></span></h1>
+    <p class="page-anime ph-intro masque-ecran-bas">Gratuite et sans engagement. Et tous nos honoraires sont écrits ici, noir sur blanc.</p>
+    <p class="page-anime"><a href="/contact?sujet=estimation" class="bouton" data-libelle="Contact" data-action-principale>Demander une estimation</a></p>
+    <p class="page-anime petit" data-info-cle>Prix hors TVA (HTVA) : la TVA belge est de 21 %.</p>
+  </div>
+  <figure class="media ph-media" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;--cadrage-mobile:50% 45%">
+  <picture>
+    <img src="/assets/images/grok/signature-1168.webp" srcset="/assets/images/grok/signature-480.webp 480w, /assets/images/grok/signature-640.webp 640w, /assets/images/grok/signature-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 38vw" alt="Un stylo plume posé sur une feuille épaisse, un tampon de laiton à côté" width="1168" height="1460" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="grille fond-pierre" id="grille">
+  <div class="grille-tete">
+    <p class="surtitre">La grille</p>
+    <h2 data-anime="lignes">Ce que coûte chaque mission.</h2>
+  </div>
+  <div class="ticket" data-effet="ticket" data-visuel>
+    <p class="ticket-tete">E-MMO · Grille tarifaire</p>
+    <dl>
+      <div class="ticket-ligne"><dt>Estimation</dt><dd><span class="ticket-prix" data-prix>Gratuite</span><span class="ticket-note">Sans engagement</span></dd></div><div class="ticket-ligne"><dt>Rédaction du bail et enregistrement</dt><dd><span class="ticket-prix" data-prix>100 € HTVA</span><span class="ticket-note">121 € TVA comprise</span></dd></div><div class="ticket-ligne"><dt>Rédaction du compromis</dt><dd><span class="ticket-prix" data-prix>180 € HTVA</span><span class="ticket-note">217,80 € TVA comprise</span></dd></div><div class="ticket-ligne"><dt>Mission de location</dt><dd><span class="ticket-prix" data-prix>1 mois de loyer</span><span class="ticket-note">HTVA : la commission égale le premier loyer</span></dd></div><div class="ticket-ligne"><dt>Mission de vente</dt><dd><span class="ticket-prix" data-prix>Forfait HTVA</span><span class="ticket-note">Montant donné par l&#39;agence pour votre bien</span></dd></div>
+    </dl>
+  </div>
+</section>
+<section class="calcul" id="calcul">
+  <div class="calcul-texte">
+    <p class="surtitre">Mission de location</p>
+    <h2 data-anime="lignes">Votre commission, calculée.</h2>
+    <p data-anime>La commission de location égale le premier loyer, hors TVA. Entrez le loyer mensuel :</p>
+    <div class="champ calcul-champ">
+      <label for="loyer">Loyer mensuel (€)</label>
+      <input id="loyer" name="loyer" type="number" inputmode="numeric" min="300" max="10000" step="10" value="1321">
+      <input id="loyer-curseur" type="range" min="300" max="5000" step="10" value="1321" aria-label="Loyer mensuel (€)">
+    </div>
+    <p class="petit">Valeur de départ : 1 321 €, le loyer moyen à Bruxelles en 2024 cité dans un article de l&#39;agence.</p>
+  </div>
+  <div class="calcul-resultat" data-effet="calcul" data-visuel aria-live="polite">
+    <p class="calcul-l"><span>Commission HTVA</span><span class="calcul-v" data-calcul="htva" data-prix>1 321,00 €</span></p>
+    <p class="calcul-l"><span>TVA 21 %</span><span class="calcul-v" data-calcul="tva" data-prix>277,41 €</span></p>
+    <p class="calcul-l calcul-total"><span>Commission TVA comprise</span><span class="calcul-v" data-calcul="tvac" data-prix>1 598,41 €</span></p>
+    <p class="calcul-barre" aria-hidden="true"><span class="calcul-barre-htva"></span><span class="calcul-barre-tva"></span></p>
+    <p class="petit">Calcul illustratif : le montant exact figure dans votre mandat.</p>
+  </div>
+</section>
+<section class="offert fond-marine" id="offert">
+  <div class="tampon" data-effet="tampon-offert" data-visuel aria-hidden="true"><span>Offert</span></div>
+  <div>
+    <p class="surtitre">Offert</p>
+    <h2 data-anime="lignes">Le renseignement urbanistique, pour vous.</h2>
+    <p data-anime>Quand la vente se fait avec E-mmo, la demande de renseignement urbanistique est offerte.</p>
+  </div>
+</section>
+<section class="carte-fin" id="fin">
+  <div class="carte-fin-boite">
+    <h2 data-anime="mots">Le forfait de vente pour votre bien ?</h2>
+    <p>Il dépend du bien : demandez-le directement à l&#39;agence.</p>
+    <p><a href="/contact?sujet=vente" class="bouton" data-libelle="Contact">Demander le forfait</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="E-mmo" width="180" height="50">
+      <p>Vendre, louer, faire gérer à Bruxelles et dans ses environs.</p>
+    </div>
+    <div>
+      <p><strong>Nous joindre</strong></p>
+      <p>Rue du Luxembourg 16b, 1000 Bruxelles<br><a href="tel:+32486139259">+32 486 13 92 59</a><br><a href="mailto:info@e-mmo.be">info@e-mmo.be</a></p>
+      <p><a href="https://wa.me/32486139259" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/emmo_real_estate/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.immoweb.be/fr/agence/e-mmo/3945568" target="_blank" rel="noopener">Immoweb</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires" aria-current="page">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-ipi"><p>Agent immobilier agréé IPI n° 509.893 (Belgique), soumis au Code de déontologie de l&#39;IPI. Responsabilité civile professionnelle : AXA Belgium SA, police n° 730.390.160.</p></div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de travail : formulaires simulés, aucune donnée n&#39;est envoyée.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32486139259">Appeler</a>
+  <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+</div>
+</body>
+</html>

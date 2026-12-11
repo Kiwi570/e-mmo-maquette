@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conseils immobiliers à Bruxelles · E-mmo</title>
+<meta name="description" content="Acheter, louer, investir à Bruxelles : les articles de l&#39;agence E-mmo sur les règles et le marché.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://e-mmo-maquette.vercel.app/conseils">
+<style>:root{--fond:#EEEDE8;--texte:#1F2B40;--voile-fond:#1F2B40;--ouverture-fond:#1F2B40;--menu-fond:#1F2B40}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEEDE8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="E-mmo">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Conseils immobiliers à Bruxelles · E-mmo">
+<meta property="og:description" content="Acheter, louer, investir à Bruxelles : les articles de l&#39;agence E-mmo sur les règles et le marché.">
+<meta property="og:url" content="https://e-mmo-maquette.vercel.app/conseils">
+<meta property="og:image" content="https://e-mmo-maquette.vercel.app/assets/partage/conseils-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les conseils d&#39;E-mmo : journaux et carnet sur un rebord de pierre">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"E-mmo","url":"https://e-mmo-maquette.vercel.app/","telephone":"+32486139259","email":"info@e-mmo.be","address":{"@type":"PostalAddress","streetAddress":"Rue du Luxembourg 16b","postalCode":"1000","addressLocality":"Bruxelles","addressCountry":"BE"},"areaServed":"Bruxelles et environs","sameAs":["https://www.instagram.com/emmo_real_estate/","https://www.immoweb.be/fr/agence/e-mmo/3945568"],"description":"Agence immobilière agréée IPI (n° 509.893) à Bruxelles : vente, location, estimation, gestion locative, conseils et conciergerie immobilière."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><svg class="voile-maison" viewBox="0 0 40 40" width="56" height="56" aria-hidden="true"><path d="M4 19 L20 5 L36 19 M10 14 V35 H30 V14 M17 35 V26 H23 V35"/></svg><span data-voile-libelle>Conseils</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-maison" viewBox="0 0 40 40" width="72" height="72" data-ouverture-objet aria-hidden="true"><path class="om-toit" d="M4 19 L20 5 L36 19"/><path class="om-murs" d="M10 14 V35 H30 V14"/><path class="om-porte" d="M17 35 V26 H23 V35"/></svg>
+  <p class="ouverture-nom"><img src="/assets/images/logo-clair.svg" alt="" width="260" height="72"></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Agence immobilière · Bruxelles</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="E-mmo" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="122" height="34">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils" aria-current="page">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/honoraires" class="menu-lien" data-libelle="Honoraires">Honoraires</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils" aria-current="page">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+32486139259">Appeler +32 486 13 92 59</a> <a class="bouton bouton--clair" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouv ouv-conseils ecran" id="debut">
+  <div class="pc-tete">
+    <p class="surtitre page-anime">Conseils</p>
+    <h1 class="page-titre"><span class="page-ligne"><span>Les conseils</span></span><span class="page-ligne"><span>de l&#39;agence.</span></span></h1>
+    <p class="page-anime masque-ecran-bas">Acheter, louer, investir à Bruxelles : les règles qui changent et le marché, expliqués par Angelique Liakos pour E-mmo.</p>
+    <p class="page-anime petit" data-info-cle>11 articles, du 31 mai 2024 au 13 août 2025</p>
+    <p class="page-anime"><a class="bouton" href="#article-acheter-2025" data-action-principale>Lire le dernier article</a></p>
+  </div>
+  <figure class="media une-media" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:70% 55%;--cadrage-mobile:72% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/journaux-mobile-640.webp 640w, /assets/images/grok/journaux-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/journaux-1280.webp" srcset="/assets/images/grok/journaux-640.webp 640w, /assets/images/grok/journaux-1280.webp 1280w, /assets/images/grok/journaux-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Des journaux pliés, un carnet et un café sur un rebord de pierre, lumière du matin" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <article class="une page-anime">
+    <div class="une-texte">
+      <p class="une-etiquette">À la une · 13 août 2025</p>
+      <h2 class="une-titre"><span data-effet="une">Acheter un bien en Belgique en 2025 : ce qui change</span></h2>
+      <p>Code civil modernisé, exigences PEB plus strictes, taux volatils, réductions de droits d&#39;enregistrement propres à chaque région : les points à vérifier avant d&#39;acheter.</p>
+      <p><a class="lien-fleche" href="#articles">Tous les articles</a></p>
+    </div>
+  </article>
+</section>
+<section class="articles" id="articles">
+  <div class="articles-tete">
+    <p class="surtitre">Tous les articles</p>
+    <h2 data-anime="lignes">Par sujet.</h2>
+    <div class="filtres" role="group" aria-label="Filtrer les articles par sujet">
+      <button type="button" class="filtre" data-rubrique="tout" aria-pressed="true">Tout <span class="filtre-n">11</span></button><button type="button" class="filtre" data-rubrique="acheter" aria-pressed="false">Acheter <span class="filtre-n">5</span></button><button type="button" class="filtre" data-rubrique="louer" aria-pressed="false">Louer <span class="filtre-n">3</span></button><button type="button" class="filtre" data-rubrique="investir" aria-pressed="false">Investir <span class="filtre-n">1</span></button><button type="button" class="filtre" data-rubrique="reglementation" aria-pressed="false">Règles <span class="filtre-n">2</span></button>
+    </div>
+  </div>
+  <ul class="liste-articles" data-anime="cascade">
+    <li class="article" id="article-acheter-2025" data-rubrique-article="acheter">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/acheter-1280.webp" srcset="/assets/images/blog/acheter-480.webp 480w, /assets/images/blog/acheter-640.webp 640w, /assets/images/blog/acheter-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>13 août 2025</span> · <span>Acheter</span></p>
+        <h3>Acheter un bien en Belgique en 2025 : ce qui change</h3>
+        <p>Code civil modernisé, exigences PEB plus strictes, taux volatils, réductions de droits d&#39;enregistrement propres à chaque région : les points à vérifier avant d&#39;acheter.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-clause-credit" data-rubrique-article="acheter">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/acte-1280.webp" srcset="/assets/images/blog/acte-480.webp 480w, /assets/images/blog/acte-640.webp 640w, /assets/images/blog/acte-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>1er mai 2025</span> · <span>Acheter</span></p>
+        <h3>Clause suspensive de crédit : ce qui protège l&#39;acheteur</h3>
+        <p>Si le prêt hypothécaire est refusé, la vente tombe sans pénalité pour l&#39;acheteur. L&#39;article détaille les délais habituels et les attestations de refus à fournir.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-annee-2025" data-rubrique-article="acheter">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/annee-1280.webp" srcset="/assets/images/blog/annee-480.webp 480w, /assets/images/blog/annee-640.webp 640w, /assets/images/blog/annee-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>24 avril 2025</span> · <span>Acheter</span></p>
+        <h3>Pourquoi 2025 est une année propice pour acheter</h3>
+        <p>Selon l&#39;article, des taux hypothécaires entre 2,75 % et 3,25 % sur 25 ans, et des loyers bruxellois en hausse de 5 % en 2024 (1 321 € en moyenne).</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-loyers-abusifs" data-rubrique-article="reglementation">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/loyers-1280.webp" srcset="/assets/images/blog/loyers-480.webp 480w, /assets/images/blog/loyers-640.webp 640w, /assets/images/blog/loyers-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>29 mars 2025</span> · <span>Règles</span></p>
+        <h3>Lutte contre les loyers abusifs à Bruxelles</h3>
+        <p>Une ordonnance votée en commission encadre les loyers excessifs, selon la surface, la localisation et l&#39;état du bien, avec un recours pour les locataires.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-colocation" data-rubrique-article="louer">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/colocation-1280.webp" srcset="/assets/images/blog/colocation-480.webp 480w, /assets/images/blog/colocation-640.webp 640w, /assets/images/blog/colocation-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>24 mars 2025</span> · <span>Louer</span></p>
+        <h3>La colocation en Belgique : l&#39;essentiel</h3>
+        <p>Un bail signé par tous, complété d&#39;un pacte de colocation qui fixe le partage des dépenses et les règles de vie commune.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-options-achat" data-rubrique-article="acheter">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/options-1280.webp" srcset="/assets/images/blog/options-480.webp 480w, /assets/images/blog/options-640.webp 640w, /assets/images/blog/options-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>13 mars 2025</span> · <span>Acheter</span></p>
+        <h3>Attention aux pièges des options d&#39;achat</h3>
+        <p>À Bruxelles et en Flandre, des intermédiaires revendent des options d&#39;achat à des acheteurs mal informés : ce qui semble simple complique la vente.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-petit-budget" data-rubrique-article="investir">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/investir-1280.webp" srcset="/assets/images/blog/investir-480.webp 480w, /assets/images/blog/investir-640.webp 640w, /assets/images/blog/investir-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="854" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>6 mars 2025</span> · <span>Investir</span></p>
+        <h3>Investir dans l&#39;immobilier avec un budget restreint</h3>
+        <p>Box de garage, places de parking, kots, biens à rénover, co-investissement : commencer petit pour bâtir un patrimoine.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-questions-bruxelles" data-rubrique-article="reglementation">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/questions-1280.webp" srcset="/assets/images/blog/questions-480.webp 480w, /assets/images/blog/questions-640.webp 640w, /assets/images/blog/questions-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>3 mars 2025</span> · <span>Règles</span></p>
+        <h3>Questions immobilières à Bruxelles</h3>
+        <p>Depuis le 1er novembre 2024, un nouveau bail mentionne le loyer payé par l&#39;ancien locataire (Code bruxellois du logement, articles 217 et 241).</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-enregistrement-baux" data-rubrique-article="louer">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/bailleurs-1280.webp" srcset="/assets/images/blog/bailleurs-480.webp 480w, /assets/images/blog/bailleurs-640.webp 640w, /assets/images/blog/bailleurs-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>13 décembre 2024</span> · <span>Louer</span></p>
+        <h3>Bailleurs bruxellois : l&#39;enregistrement des baux change</h3>
+        <p>L&#39;article annonce une plateforme régionale d&#39;enregistrement des baux à partir du 1er janvier 2025, qui remplace MyRent : un seul enregistrement.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-baux-bruxelles" data-rubrique-article="louer">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/reglementation-1280.webp" srcset="/assets/images/blog/reglementation-480.webp 480w, /assets/images/blog/reglementation-640.webp 640w, /assets/images/blog/reglementation-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>17 novembre 2024</span> · <span>Louer</span></p>
+        <h3>Nouvelle réglementation des baux à Bruxelles</h3>
+        <p>Hausses de loyer encadrées par l&#39;indice, modèle de bail standardisé, préavis du propriétaire allongés : ce qui s&#39;applique aux baux de résidence principale.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li><li class="article" id="article-acte-en-ligne" data-rubrique-article="acheter">
+      <figure class="media article-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/blog/tva-1280.webp" srcset="/assets/images/blog/tva-480.webp 480w, /assets/images/blog/tva-640.webp 640w, /assets/images/blog/tva-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 24vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <p class="carte-article-meta"><span>31 mai 2024</span> · <span>Acheter</span></p>
+        <h3>Signer son acte notarié en ligne</h3>
+        <p>Depuis le 8 avril, un acte notarié peut être signé à distance ; il se retrouve ensuite dans l&#39;application gratuite Izimi.</p>
+        <p class="article-autrice">Angelique Liakos</p>
+      </div>
+    </li>
+  </ul>
+  <p class="articles-vide" hidden>Aucun article dans ce sujet pour l&#39;instant.</p>
+</section>
+<section class="question fond-marine" id="question">
+  <h2 data-anime="lignes">Votre question n&#39;est pas ici ?</h2>
+  <p data-anime>Posez-la directement à l&#39;agence : par téléphone, par WhatsApp ou par e-mail.</p>
+  <p class="question-actions">
+    <a href="/contact?sujet=question" class="bouton" data-libelle="Contact">Poser ma question</a>
+    <a class="bouton bouton--contour" href="https://wa.me/32486139259" target="_blank" rel="noopener">WhatsApp<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a>
+  </p>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="E-mmo" width="180" height="50">
+      <p>Vendre, louer, faire gérer à Bruxelles et dans ses environs.</p>
+    </div>
+    <div>
+      <p><strong>Nous joindre</strong></p>
+      <p>Rue du Luxembourg 16b, 1000 Bruxelles<br><a href="tel:+32486139259">+32 486 13 92 59</a><br><a href="mailto:info@e-mmo.be">info@e-mmo.be</a></p>
+      <p><a href="https://wa.me/32486139259" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/emmo_real_estate/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.immoweb.be/fr/agence/e-mmo/3945568" target="_blank" rel="noopener">Immoweb</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/honoraires" data-libelle="Honoraires">Honoraires</a></li><li><a href="/conseils" data-libelle="Conseils" aria-current="page">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-ipi"><p>Agent immobilier agréé IPI n° 509.893 (Belgique), soumis au Code de déontologie de l&#39;IPI. Responsabilité civile professionnelle : AXA Belgium SA, police n° 730.390.160.</p></div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de travail : formulaires simulés, aucune donnée n&#39;est envoyée.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32486139259">Appeler</a>
+  <a class="bouton" href="/contact?sujet=estimation" data-libelle="Contact">Estimer mon bien</a>
+</div>
+</body>
+</html>

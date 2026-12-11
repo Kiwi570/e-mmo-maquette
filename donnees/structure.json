@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "E-mmo",
+  "url": "https://e-mmo-maquette.vercel.app/",
+  "telephone": "+32486139259",
+  "email": "info@e-mmo.be",
+  "address": { "@type": "PostalAddress", "streetAddress": "Rue du Luxembourg 16b", "postalCode": "1000", "addressLocality": "Bruxelles", "addressCountry": "BE" },
+  "areaServed": "Bruxelles et environs",
+  "sameAs": ["https://www.instagram.com/emmo_real_estate/", "https://www.immoweb.be/fr/agence/e-mmo/3945568"],
+  "description": { "fr": "Agence immobilière agréée IPI (n° 509.893) à Bruxelles : vente, location, estimation, gestion locative, conseils et conciergerie immobilière." }
+}

@@ -1,0 +1,13 @@
+{
+  "client": "e-mmo",
+  "nom": "La maison bruxelloise",
+  "ambiance": "calm, warm and trustworthy",
+  "palette": "pale grey stone, deep navy blue, brick red touches and warm brass",
+  "lumiere": "soft warm dusk light",
+  "matieres": "painted wood, brass, pale bluestone and thick paper",
+  "saison": "late autumn",
+  "lieu": "a quiet nineteenth-century townhouse, close detail only",
+  "sujet": "a nineteenth-century townhouse",
+  "lieux_reels": ["Bruxelles", "Brussels", "Rue du Luxembourg", "Rue du Congrès", "place du Luxembourg", "Belgique", "Belgium", "Wallonie", "Flandre", "Ixelles"],
+  "lieu_du_client": ["agency office", "bureau de l'agence", "storefront", "vitrine", "for sale", "à vendre", "listing", "living room", "salon", "bedroom", "chambre", "kitchen", "cuisine", "apartment", "appartement", "facade", "façade"]
+}

@@ -1,0 +1,1502 @@
+{
+  "dossier": "/Users/paul/Downloads/e-mmo-recu",
+  "date": "2026-12-11T15:08:39.592Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "logo.jpg",
+      "ecarter": "acheter-bien-belgique-2025-2.jpg",
+      "type": "doublon",
+      "distance": 7,
+      "ressemblance": 0.98
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 25798,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 38.6,
+        "l": 62.2,
+        "h": 23.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 18.7,
+        "bruit": 0.04,
+        "compression": 0.79,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0042b00f0fb04400",
+      "drapeaux": [
+        "logo",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "salon-urbain.jpg",
+      "nom": "salon-urbain",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1121,
+      "ratio": "16:9",
+      "ratio_valeur": 1.784,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 367927,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 30.9,
+        "l": 38.2,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        54
+      ],
+      "cadrage_css": "51% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 34.4,
+        "bruit": 0.81,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "22a0e0a6a272cccc",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "collocation-belgique-tout-vous.jpg",
+      "nom": "collocation-belgique-tout-vous",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 198776,
+      "transparence": false,
+      "sujet": {
+        "x": 18.2,
+        "y": 12.5,
+        "l": 68.9,
+        "h": 87.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        46
+      ],
+      "cadrage_css": "45% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 17.9,
+        "bruit": 0.31,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c3b3a7a73737b87c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "nouvelle-reglementation-baux-location.jpg",
+      "nom": "nouvelle-reglementation-baux-location",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 102242,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 22.9,
+        "l": 33.6,
+        "h": 42.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        51
+      ],
+      "cadrage_css": "29% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 14.2,
+        "bruit": 0.13,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0000203050303000",
+      "drapeaux": [
+        "autre",
+        "calme droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "pourquoi-2025-est-elle.jpg",
+      "nom": "pourquoi-2025-est-elle",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 277165,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 6.2,
+        "l": 95.3,
+        "h": 75.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        37
+      ],
+      "cadrage_css": "50% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 14.5,
+        "bruit": 0.5,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "646bc10310306860",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "comment-investir-immobilier-budget.jpg",
+      "nom": "comment-investir-immobilier-budget",
+      "drapeau": "produit",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 489726,
+      "transparence": false,
+      "sujet": {
+        "x": 11,
+        "y": 45.6,
+        "l": 53.9,
+        "h": 46.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        57
+      ],
+      "cadrage_css": "39% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 51.4,
+        "bruit": 1.43,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e06e76f69b983877",
+      "drapeaux": [
+        "produit",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "e-mmo-blog-e.jpg",
+      "nom": "e-mmo-blog-e",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1174,
+      "ratio": "1.7",
+      "ratio_valeur": 1.704,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 145381,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 11.3,
+        "l": 29.5,
+        "h": 79.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        27,
+        40
+      ],
+      "cadrage_css": "27% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 6.1,
+        "bruit": 0.29,
+        "compression": 2.21,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "dece8fb8f8eef268",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "nouvelle-obligation-bailleurs-bruxellois.png",
+      "nom": "nouvelle-obligation-bailleurs-bruxellois",
+      "drapeau": "autre",
+      "largeur": 1440,
+      "hauteur": 1080,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3640044,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 58.8,
+        "l": 36.7,
+        "h": 41,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        28,
+        69
+      ],
+      "cadrage_css": "28% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 145.8,
+        "bruit": 2.14,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9cfe36947cacb270",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "acheter-bien-belgique-2025.jpg",
+      "nom": "acheter-bien-belgique-2025",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 967,
+      "ratio": "1.12",
+      "ratio_valeur": 1.117,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 202900,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 5.6,
+        "l": 43.6,
+        "h": 52.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        63,
+        33
+      ],
+      "cadrage_css": "63% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.54,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "272b26ae061c2d2d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "tva-travaux-demolition-reconstruction.jpg",
+      "nom": "tva-travaux-demolition-reconstruction",
+      "drapeau": "autre",
+      "largeur": 685,
+      "hauteur": 668,
+      "ratio": "1.03",
+      "ratio_valeur": 1.025,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 104576,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 22.1,
+        "l": 20.6,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        32
+      ],
+      "cadrage_css": "37% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 35.9,
+        "bruit": 0.84,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "685 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "00eca8b8b8284ce0",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "tarifs-e-mmo-agence.jpg",
+      "nom": "tarifs-e-mmo-agence",
+      "drapeau": "produit",
+      "largeur": 1125,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 136813,
+      "transparence": false,
+      "sujet": {
+        "x": 8.5,
+        "y": 7.3,
+        "l": 76.2,
+        "h": 30,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        27
+      ],
+      "cadrage_css": "45% 27%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 75.9,
+        "bruit": 0.4,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "E-MMO • · emmo · iate · E-MMO • · GRILLE TARIFAIRE · Estimation · Gratuite et sans engagement · Rédaction de contrat · de bail + enregistrement · 100 € HTVA · R",
+        "blocs": 22,
+        "surface": 12.9,
+        "details": [
+          {
+            "texte": "E-MMO •",
+            "niveau": "marque"
+          },
+          {
+            "texte": "emmo",
+            "niveau": "marque"
+          },
+          {
+            "texte": "iate",
+            "niveau": "marque"
+          },
+          {
+            "texte": "E-MMO •",
+            "niveau": "marque"
+          },
+          {
+            "texte": "GRILLE TARIFAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Estimation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Gratuite et sans engagement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rédaction de contrat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de bail + enregistrement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100 € HTVA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rédaction de compromis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "180 € HTVA",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "210d86161e1e9721",
+      "drapeaux": [
+        "produit",
+        "document lisible",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "acheter-bien-belgique-2025-2.jpg",
+      "nom": "acheter-bien-belgique-2025-2",
+      "drapeau": "produit",
+      "largeur": 1079,
+      "hauteur": 1079,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 58356,
+      "transparence": false,
+      "sujet": {
+        "x": 18.3,
+        "y": 38.9,
+        "l": 51.5,
+        "h": 22,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        47
+      ],
+      "cadrage_css": "45% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 33.4,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1079 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0002d00f0fa00200",
+      "doublon_de": {
+        "fichier": "logo.jpg",
+        "type": "doublon",
+        "distance": 7,
+        "ressemblance": 0.98
+      },
+      "drapeaux": [
+        "produit",
+        "petite",
+        "doublon de logo.jpg",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "nouveau-acheteurs-immobiliers-belgique.png",
+      "nom": "nouveau-acheteurs-immobiliers-belgique",
+      "drapeau": "autre",
+      "largeur": 1080,
+      "hauteur": 1350,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 578297,
+      "transparence": true,
+      "sujet": {
+        "x": 25.7,
+        "y": 35.5,
+        "l": 49.3,
+        "h": 24.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        43
+      ],
+      "cadrage_css": "50% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 33.4,
+        "bruit": 0.54,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "NEW ON · THE BLOG · La clause suspensive de · crédit devient obligatoire · www.e-mmo.be",
+        "blocs": 5,
+        "surface": 6.2,
+        "details": [
+          {
+            "texte": "NEW ON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "THE BLOG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La clause suspensive de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "crédit devient obligatoire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.e-mmo.be",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "735c96968e0e6931",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "lutte-contre-loyers-abusifs.jpg",
+      "nom": "lutte-contre-loyers-abusifs",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1338,
+      "ratio": "3:2",
+      "ratio_valeur": 1.495,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 328700,
+      "transparence": false,
+      "sujet": {
+        "x": 10.5,
+        "y": 38.1,
+        "l": 34.3,
+        "h": 34.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        28,
+        49
+      ],
+      "cadrage_css": "28% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 30.3,
+        "bruit": 0.75,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8e9f0dc743486c4",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "collocation-belgique-tout-vous-2.jpg",
+      "nom": "collocation-belgique-tout-vous-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 336622,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 5.9,
+        "l": 36.8,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        29
+      ],
+      "cadrage_css": "42% 29%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.94,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0a82848212302416",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "attention-pieges-options-achat.jpg",
+      "nom": "attention-pieges-options-achat",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 235030,
+      "transparence": false,
+      "sujet": {
+        "x": 6.9,
+        "y": 15.5,
+        "l": 88.9,
+        "h": 40.4,
+        "source": "visage"
+      },
+      "visages": 5,
+      "cadrage": [
+        51,
+        33
+      ],
+      "cadrage_css": "51% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 20.4,
+        "bruit": 0.37,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cce868c1c1eae8f0",
+      "drapeaux": [
+        "produit",
+        "5 visages"
+      ]
+    },
+    {
+      "fichier": "questions-immobilieres-bruxelles-vous.jpg",
+      "nom": "questions-immobilieres-bruxelles-vous",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 238686,
+      "transparence": false,
+      "sujet": {
+        "x": 32.7,
+        "y": 8.5,
+        "l": 28.6,
+        "h": 56.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        33
+      ],
+      "cadrage_css": "47% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 24.2,
+        "bruit": 0.68,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b69696d6d6d6d6e4",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "nouvelle-obligation-bailleurs-bruxellois-2.jpg",
+      "nom": "nouvelle-obligation-bailleurs-bruxellois-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 211740,
+      "transparence": false,
+      "sujet": {
+        "x": 51.9,
+        "y": 14.4,
+        "l": 48.1,
+        "h": 85.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        32,
+        44
+      ],
+      "cadrage_css": "32% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 17.5,
+        "bruit": 0.37,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9fb3337961e1d9f1",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "nouvelle-reglementation-baux-location-2.jpg",
+      "nom": "nouvelle-reglementation-baux-location-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 301290,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 48.5,
+        "l": 16.2,
+        "h": 19.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        58
+      ],
+      "cadrage_css": "32% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 37.8,
+        "bruit": 0.52,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "eade35e774b7b490",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "signer-acte-notarie-ligne.jpg",
+      "nom": "signer-acte-notarie-ligne",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1920,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 171566,
+      "transparence": false,
+      "sujet": {
+        "x": 0.6,
+        "y": 45.4,
+        "l": 41.2,
+        "h": 21.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        25,
+        56
+      ],
+      "cadrage_css": "25% 56%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 2.4,
+        "bruit": 0.24,
+        "compression": 1.8,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "34263235f9dc3252",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "tva-travaux-demolition-reconstruction-2.jpg",
+      "nom": "tva-travaux-demolition-reconstruction-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 214995,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0.4,
+        "l": 99.8,
+        "h": 73.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        39
+      ],
+      "cadrage_css": "48% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.99
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 0.43,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "«Ne cover Mixel",
+        "blocs": 1,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "«Ne cover Mixel",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "9392d998dc9e86a0",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "filigrane ou marque"
+      ]
+    }
+  ]
+}

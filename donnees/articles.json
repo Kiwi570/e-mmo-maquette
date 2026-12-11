@@ -1,0 +1,22 @@
+{
+  "articles": [
+    { "id": "acheter-2025", "titre": "Acheter un bien en Belgique en 2025 : ce qui change", "date": "2025-08-13", "dateTexte": "13 août 2025", "rubrique": "acheter", "image": "blog/acheter", "resume": "Code civil modernisé, exigences PEB plus strictes, taux volatils, réductions de droits d'enregistrement propres à chaque région : les points à vérifier avant d'acheter." },
+    { "id": "clause-credit", "titre": "Clause suspensive de crédit : ce qui protège l'acheteur", "date": "2025-05-01", "dateTexte": "1er mai 2025", "rubrique": "acheter", "image": "blog/acte", "resume": "Si le prêt hypothécaire est refusé, la vente tombe sans pénalité pour l'acheteur. L'article détaille les délais habituels et les attestations de refus à fournir." },
+    { "id": "annee-2025", "titre": "Pourquoi 2025 est une année propice pour acheter", "date": "2025-04-24", "dateTexte": "24 avril 2025", "rubrique": "acheter", "image": "blog/annee", "resume": "Selon l'article, des taux hypothécaires entre 2,75 % et 3,25 % sur 25 ans, et des loyers bruxellois en hausse de 5 % en 2024 (1 321 € en moyenne)." },
+    { "id": "loyers-abusifs", "titre": "Lutte contre les loyers abusifs à Bruxelles", "date": "2025-03-29", "dateTexte": "29 mars 2025", "rubrique": "reglementation", "image": "blog/loyers", "resume": "Une ordonnance votée en commission encadre les loyers excessifs, selon la surface, la localisation et l'état du bien, avec un recours pour les locataires." },
+    { "id": "colocation", "titre": "La colocation en Belgique : l'essentiel", "date": "2025-03-24", "dateTexte": "24 mars 2025", "rubrique": "louer", "image": "blog/colocation", "resume": "Un bail signé par tous, complété d'un pacte de colocation qui fixe le partage des dépenses et les règles de vie commune." },
+    { "id": "options-achat", "titre": "Attention aux pièges des options d'achat", "date": "2025-03-13", "dateTexte": "13 mars 2025", "rubrique": "acheter", "image": "blog/options", "resume": "À Bruxelles et en Flandre, des intermédiaires revendent des options d'achat à des acheteurs mal informés : ce qui semble simple complique la vente." },
+    { "id": "petit-budget", "titre": "Investir dans l'immobilier avec un budget restreint", "date": "2025-03-06", "dateTexte": "6 mars 2025", "rubrique": "investir", "image": "blog/investir", "resume": "Box de garage, places de parking, kots, biens à rénover, co-investissement : commencer petit pour bâtir un patrimoine." },
+    { "id": "questions-bruxelles", "titre": "Questions immobilières à Bruxelles", "date": "2025-03-03", "dateTexte": "3 mars 2025", "rubrique": "reglementation", "image": "blog/questions", "resume": "Depuis le 1er novembre 2024, un nouveau bail mentionne le loyer payé par l'ancien locataire (Code bruxellois du logement, articles 217 et 241)." },
+    { "id": "enregistrement-baux", "titre": "Bailleurs bruxellois : l'enregistrement des baux change", "date": "2024-12-13", "dateTexte": "13 décembre 2024", "rubrique": "louer", "image": "blog/bailleurs", "resume": "L'article annonce une plateforme régionale d'enregistrement des baux à partir du 1er janvier 2025, qui remplace MyRent : un seul enregistrement." },
+    { "id": "baux-bruxelles", "titre": "Nouvelle réglementation des baux à Bruxelles", "date": "2024-11-17", "dateTexte": "17 novembre 2024", "rubrique": "louer", "image": "blog/reglementation", "resume": "Hausses de loyer encadrées par l'indice, modèle de bail standardisé, préavis du propriétaire allongés : ce qui s'applique aux baux de résidence principale." },
+    { "id": "acte-en-ligne", "titre": "Signer son acte notarié en ligne", "date": "2024-05-31", "dateTexte": "31 mai 2024", "rubrique": "acheter", "image": "blog/tva", "resume": "Depuis le 8 avril, un acte notarié peut être signé à distance ; il se retrouve ensuite dans l'application gratuite Izimi." }
+  ],
+  "rubriques": [
+    { "id": "tout", "nom": "Tout" },
+    { "id": "acheter", "nom": "Acheter" },
+    { "id": "louer", "nom": "Louer" },
+    { "id": "investir", "nom": "Investir" },
+    { "id": "reglementation", "nom": "Règles" }
+  ]
+}

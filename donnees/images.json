@@ -1,0 +1,1658 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/logo.jpg",
+    "role": "logo",
+    "alt": "E-mmo",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "2d6383791d0cddcd",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 1264,
+      "logo-480.webp": 2672
+    },
+    "media": "c.media({ nom: 'logo', alt: \"E-mmo\", sizes: '240px' })"
+  },
+  "grok/ouverture": {
+    "nom": "grok/ouverture",
+    "source": "recu/grok/ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une clé de laiton dans la serrure d'une porte verte entrouverte, lumière chaude du soir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c0672769d9b8a2c9",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "30% 54%"
+    },
+    "cadrage": "24% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1408,
+      "height": 1408,
+      "source": [
+        1408,
+        1408
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,36 fois (source de 1408 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ouverture-640.webp",
+      "grok/ouverture-1280.webp",
+      "grok/ouverture-1920.webp",
+      "grok/ouverture-mobile-640.webp",
+      "grok/ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ouverture-640.webp": 20242,
+      "grok/ouverture-1280.webp": 66792,
+      "grok/ouverture-1920.webp": 115234,
+      "grok/ouverture-mobile-640.webp": 24424,
+      "grok/ouverture-mobile-1080.webp": 59110
+    },
+    "media": "c.media({ nom: 'grok/ouverture', alt: \"Une clé de laiton dans la serrure d'une porte verte entrouverte, lumière chaude du soir\", cadrage: '24% 54%', cadrageMobile: '30% 54%', sizes: '100vw', priorite: true })"
+  },
+  "grok/cles": {
+    "nom": "grok/cles",
+    "source": "recu/grok/cles.jpg",
+    "role": "ouverture",
+    "alt": "Un trousseau de clés anciennes et modernes posé sur une pierre bleue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "24a77d11e58f8e0f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "69% 53%",
+    "sujet": {
+      "x": 53.1,
+      "y": 27.8,
+      "l": 31.3,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.86,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cles-640.webp",
+      "grok/cles-1280.webp",
+      "grok/cles-1920.webp",
+      "grok/cles-mobile-640.webp",
+      "grok/cles-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cles-640.webp": 39844,
+      "grok/cles-1280.webp": 177722,
+      "grok/cles-1920.webp": 241598,
+      "grok/cles-mobile-640.webp": 101928,
+      "grok/cles-mobile-1080.webp": 187456
+    },
+    "media": "c.media({ nom: 'grok/cles', alt: \"Un trousseau de clés anciennes et modernes posé sur une pierre bleue\", cadrage: '69% 53%', cadrageMobile: '50% 53%', sizes: '100vw', priorite: true })"
+  },
+  "grok/signature": {
+    "nom": "grok/signature",
+    "source": "recu/grok/signature.jpg",
+    "role": "carte-service",
+    "alt": "Un stylo plume posé sur une feuille épaisse, un tampon de laiton à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "66c8eb8b84f43b91",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/signature-480.webp",
+      "grok/signature-640.webp",
+      "grok/signature-1168.webp"
+    ],
+    "poids": {
+      "grok/signature-480.webp": 22394,
+      "grok/signature-640.webp": 35992,
+      "grok/signature-1168.webp": 89978
+    },
+    "media": "c.media({ nom: 'grok/signature', alt: \"Un stylo plume posé sur une feuille épaisse, un tampon de laiton à côté\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/journaux": {
+    "nom": "grok/journaux",
+    "source": "recu/grok/journaux.jpg",
+    "role": "section-fond",
+    "alt": "Des journaux pliés, un carnet et un café sur un rebord de pierre, lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2fbbbd6ef5d15878",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "72% 60%",
+    "sujet": {
+      "x": 37.5,
+      "y": 0,
+      "l": 62.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.86,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/journaux-640.webp",
+      "grok/journaux-1280.webp",
+      "grok/journaux-1920.webp",
+      "grok/journaux-mobile-640.webp",
+      "grok/journaux-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/journaux-640.webp": 15150,
+      "grok/journaux-1280.webp": 47886,
+      "grok/journaux-1920.webp": 86874,
+      "grok/journaux-mobile-640.webp": 33254,
+      "grok/journaux-mobile-1080.webp": 66194
+    },
+    "media": "c.media({ nom: 'grok/journaux', alt: \"Des journaux pliés, un carnet et un café sur un rebord de pierre, lumière du matin\", cadrage: '72% 60%', cadrageMobile: '50% 60%', sizes: '100vw' })"
+  },
+  "grok/boite-outils": {
+    "nom": "grok/boite-outils",
+    "source": "recu/grok/boite-outils.jpg",
+    "role": "carte-service",
+    "alt": "Une caisse à outils en bois ouverte, un niveau et un rouleau de ruban de masquage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "35ec7e69fb2ded47",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 109,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/boite-outils-480.webp",
+      "grok/boite-outils-640.webp",
+      "grok/boite-outils-1168.webp"
+    ],
+    "poids": {
+      "grok/boite-outils-480.webp": 21130,
+      "grok/boite-outils-640.webp": 37596,
+      "grok/boite-outils-1168.webp": 104788
+    },
+    "media": "c.media({ nom: 'grok/boite-outils', alt: \"Une caisse à outils en bois ouverte, un niveau et un rouleau de ruban de masquage\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/cartons": {
+    "nom": "grok/cartons",
+    "source": "recu/grok/cartons.jpg",
+    "role": "carte-service",
+    "alt": "Trois cartons de déménagement empilés contre un mur blanc, une plante posée dessus",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7f82447cdbd31a18",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 7.8,
+      "l": 90.9,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 213,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cartons-480.webp",
+      "grok/cartons-640.webp",
+      "grok/cartons-1168.webp"
+    ],
+    "poids": {
+      "grok/cartons-480.webp": 14414,
+      "grok/cartons-640.webp": 24012,
+      "grok/cartons-1168.webp": 66388
+    },
+    "media": "c.media({ nom: 'grok/cartons', alt: \"Trois cartons de déménagement empilés contre un mur blanc, une plante posée dessus\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/main-cles": {
+    "nom": "grok/main-cles",
+    "source": "recu/grok/main-cles.jpg",
+    "role": "carte-service",
+    "alt": "Une clé sur un porte-clés en cuir, tendue d'une main à l'autre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c4626461bad891ca",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 15.6,
+      "y": 27.3,
+      "l": 65.6,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/main-cles-480.webp",
+      "grok/main-cles-640.webp",
+      "grok/main-cles-1168.webp"
+    ],
+    "poids": {
+      "grok/main-cles-480.webp": 8464,
+      "grok/main-cles-640.webp": 13544,
+      "grok/main-cles-1168.webp": 35908
+    },
+    "media": "c.media({ nom: 'grok/main-cles', alt: \"Une clé sur un porte-clés en cuir, tendue d'une main à l'autre\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/metre": {
+    "nom": "grok/metre",
+    "source": "recu/grok/metre.jpg",
+    "role": "carte-service",
+    "alt": "Un mètre pliant de menuisier à demi déplié sur un parquet clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "161534c7b744b6e5",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "31% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 90
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metre-480.webp",
+      "grok/metre-640.webp",
+      "grok/metre-1168.webp"
+    ],
+    "poids": {
+      "grok/metre-480.webp": 24504,
+      "grok/metre-640.webp": 41372,
+      "grok/metre-1168.webp": 106212
+    },
+    "media": "c.media({ nom: 'grok/metre', alt: \"Un mètre pliant de menuisier à demi déplié sur un parquet clair\", cadrage: '31% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/tableau-cles": {
+    "nom": "grok/tableau-cles",
+    "source": "recu/grok/tableau-cles.jpg",
+    "role": "404",
+    "alt": "Un tableau à clés : un crochet vide au milieu d'une rangée de clés",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9c37c66c942934b2",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 49%"
+    },
+    "cadrage": "71% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/tableau-cles-640.webp",
+      "grok/tableau-cles-1280.webp",
+      "grok/tableau-cles-1600.webp",
+      "grok/tableau-cles-mobile-640.webp",
+      "grok/tableau-cles-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/tableau-cles-640.webp": 10984,
+      "grok/tableau-cles-1280.webp": 65338,
+      "grok/tableau-cles-1600.webp": 110646,
+      "grok/tableau-cles-mobile-640.webp": 42890,
+      "grok/tableau-cles-mobile-1080.webp": 94146
+    },
+    "media": "c.media({ nom: 'grok/tableau-cles', alt: \"Un tableau à clés : un crochet vide au milieu d'une rangée de clés\", cadrage: '71% 49%', cadrageMobile: '50% 49%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "blog/colocation": {
+    "nom": "blog/colocation",
+    "source": "recu/site/collocation-belgique-tout-vous-2.jpg",
+    "role": "vignette",
+    "alt": "Coin repas lumineux, mur de briques peint en blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b4d679e71f0a3dde",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 26.2,
+      "y": 5.9,
+      "l": 43.6,
+      "h": 51.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/colocation-480.webp",
+      "blog/colocation-640.webp",
+      "blog/colocation-1280.webp"
+    ],
+    "poids": {
+      "blog/colocation-480.webp": 16034,
+      "blog/colocation-640.webp": 24874,
+      "blog/colocation-1280.webp": 72734
+    },
+    "media": "c.media({ nom: 'blog/colocation', alt: \"Coin repas lumineux, mur de briques peint en blanc\", cadrage: '50% 29%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/salon": {
+    "nom": "blog/salon",
+    "source": "recu/site/salon-urbain.jpg",
+    "role": "vignette",
+    "alt": "Salon lumineux aux tons crème",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "49d678e307555cc7",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 27.9,
+      "y": 30.9,
+      "l": 45.4,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 179,
+      "top": 0,
+      "width": 1682,
+      "height": 1121,
+      "source": [
+        2000,
+        1121
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/salon-480.webp",
+      "blog/salon-640.webp",
+      "blog/salon-1280.webp"
+    ],
+    "poids": {
+      "blog/salon-480.webp": 18040,
+      "blog/salon-640.webp": 27598,
+      "blog/salon-1280.webp": 87558
+    },
+    "media": "c.media({ nom: 'blog/salon', alt: \"Salon lumineux aux tons crème\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/baux": {
+    "nom": "blog/baux",
+    "source": "recu/site/nouvelle-reglementation-baux-location.jpg",
+    "role": "vignette",
+    "alt": "Fauteuil rose devant une niche en arche",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4161d75c2dcd64d8",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "29% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 20.2,
+      "l": 33.6,
+      "h": 44.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.95,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 55,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/baux-480.webp",
+      "blog/baux-640.webp",
+      "blog/baux-1280.webp"
+    ],
+    "poids": {
+      "blog/baux-480.webp": 4004,
+      "blog/baux-640.webp": 5926,
+      "blog/baux-1280.webp": 17328
+    },
+    "media": "c.media({ nom: 'blog/baux', alt: \"Fauteuil rose devant une niche en arche\", cadrage: '29% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/questions": {
+    "nom": "blog/questions",
+    "source": "recu/site/questions-immobilieres-bruxelles-vous.jpg",
+    "role": "vignette",
+    "alt": "Une femme songeuse près d'une fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7436126a806dff66",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 33%",
+    "sujet": {
+      "x": 32.7,
+      "y": 8.5,
+      "l": 28.6,
+      "h": 56.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/questions-480.webp",
+      "blog/questions-640.webp",
+      "blog/questions-1280.webp"
+    ],
+    "poids": {
+      "blog/questions-480.webp": 11572,
+      "blog/questions-640.webp": 18142,
+      "blog/questions-1280.webp": 54370
+    },
+    "media": "c.media({ nom: 'blog/questions', alt: \"Une femme songeuse près d'une fenêtre\", cadrage: '47% 33%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/loyers": {
+    "nom": "blog/loyers",
+    "source": "recu/site/lutte-contre-loyers-abusifs.jpg",
+    "role": "vignette",
+    "alt": "Une réunion dans une salle vitrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f63f53cc8c0c7b36",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "28% 49%",
+    "sujet": {
+      "x": 10.5,
+      "y": 38.2,
+      "l": 34.3,
+      "h": 35
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1338
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/loyers-480.webp",
+      "blog/loyers-640.webp",
+      "blog/loyers-1280.webp"
+    ],
+    "poids": {
+      "blog/loyers-480.webp": 17292,
+      "blog/loyers-640.webp": 25980,
+      "blog/loyers-1280.webp": 73388
+    },
+    "media": "c.media({ nom: 'blog/loyers', alt: \"Une réunion dans une salle vitrée\", cadrage: '28% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/bailleurs": {
+    "nom": "blog/bailleurs",
+    "source": "recu/site/nouvelle-obligation-bailleurs-bruxellois-2.jpg",
+    "role": "vignette",
+    "alt": "Deux hommes discutent autour d'une tablette",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19e0fcab73ee736d",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "32% 44%",
+    "sujet": {
+      "x": 51.9,
+      "y": 14.4,
+      "l": 48.1,
+      "h": 85.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/bailleurs-480.webp",
+      "blog/bailleurs-640.webp",
+      "blog/bailleurs-1280.webp"
+    ],
+    "poids": {
+      "blog/bailleurs-480.webp": 11970,
+      "blog/bailleurs-640.webp": 17062,
+      "blog/bailleurs-1280.webp": 41722
+    },
+    "media": "c.media({ nom: 'blog/bailleurs', alt: \"Deux hommes discutent autour d'une tablette\", cadrage: '32% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/investir": {
+    "nom": "blog/investir",
+    "source": "recu/site/comment-investir-immobilier-budget.jpg",
+    "role": "vignette",
+    "alt": "Escalier extérieur éclairé par une applique, au crépuscule",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4a334be88239e1ae",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "39% 50%",
+    "sujet": {
+      "x": 11,
+      "y": 24.3,
+      "l": 53.9,
+      "h": 75.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 696,
+      "width": 1333,
+      "height": 889,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "recadrage fort : 44 % de l'image gardée"
+    ],
+    "fichiers": [
+      "blog/investir-480.webp",
+      "blog/investir-640.webp",
+      "blog/investir-1280.webp"
+    ],
+    "poids": {
+      "blog/investir-480.webp": 10002,
+      "blog/investir-640.webp": 18568,
+      "blog/investir-1280.webp": 103100
+    },
+    "media": "c.media({ nom: 'blog/investir', alt: \"Escalier extérieur éclairé par une applique, au crépuscule\", cadrage: '39% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/annee": {
+    "nom": "blog/annee",
+    "source": "recu/site/pourquoi-2025-est-elle.jpg",
+    "role": "vignette",
+    "alt": "Billets en euros",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5aefa073045e9df4",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 6.2,
+      "l": 95.3,
+      "h": 75.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/annee-480.webp",
+      "blog/annee-640.webp",
+      "blog/annee-1280.webp"
+    ],
+    "poids": {
+      "blog/annee-480.webp": 13726,
+      "blog/annee-640.webp": 20650,
+      "blog/annee-1280.webp": 59978
+    },
+    "media": "c.media({ nom: 'blog/annee', alt: \"Billets en euros\", cadrage: '50% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/acheter": {
+    "nom": "blog/acheter",
+    "source": "recu/site/acheter-bien-belgique-2025.jpg",
+    "role": "vignette",
+    "alt": "Un homme relit un document à son bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e938a0ea424e8ef2",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "63% 44%",
+    "sujet": {
+      "x": 41.2,
+      "y": 7.5,
+      "l": 43.6,
+      "h": 70.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 720,
+      "source": [
+        1080,
+        967
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,19 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "blog/acheter-480.webp",
+      "blog/acheter-640.webp",
+      "blog/acheter-1280.webp"
+    ],
+    "poids": {
+      "blog/acheter-480.webp": 11174,
+      "blog/acheter-640.webp": 16668,
+      "blog/acheter-1280.webp": 39086
+    },
+    "media": "c.media({ nom: 'blog/acheter', alt: \"Un homme relit un document à son bureau\", cadrage: '63% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/tva": {
+    "nom": "blog/tva",
+    "source": "recu/site/tva-travaux-demolition-reconstruction-2.jpg",
+    "role": "vignette",
+    "alt": "Des mains sur des plans d'architecte",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "81c4b64c06e11bbc",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "48% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0.4,
+      "l": 99.8,
+      "h": 73.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "blog/tva-480.webp",
+      "blog/tva-640.webp",
+      "blog/tva-1280.webp"
+    ],
+    "poids": {
+      "blog/tva-480.webp": 13204,
+      "blog/tva-640.webp": 19360,
+      "blog/tva-1280.webp": 46760
+    },
+    "media": "c.media({ nom: 'blog/tva', alt: \"Des mains sur des plans d'architecte\", cadrage: '48% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/reglementation": {
+    "nom": "blog/reglementation",
+    "source": "recu/site/nouvelle-reglementation-baux-location-2.jpg",
+    "role": "vignette",
+    "alt": "Intérieur blanc et lumineux avec un escalier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "be3f497d10766aa3",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "38% 58%",
+    "sujet": {
+      "x": 27.8,
+      "y": 48.5,
+      "l": 19.2,
+      "h": 19.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/reglementation-480.webp",
+      "blog/reglementation-640.webp",
+      "blog/reglementation-1280.webp"
+    ],
+    "poids": {
+      "blog/reglementation-480.webp": 16750,
+      "blog/reglementation-640.webp": 26150,
+      "blog/reglementation-1280.webp": 67832
+    },
+    "media": "c.media({ nom: 'blog/reglementation', alt: \"Intérieur blanc et lumineux avec un escalier\", cadrage: '38% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/options": {
+    "nom": "blog/options",
+    "source": "recu/site/attention-pieges-options-achat.jpg",
+    "role": "vignette",
+    "alt": "Cinq personnes autour d'une table de réunion",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "166917f9da2af400",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 33%",
+    "sujet": {
+      "x": 6.9,
+      "y": 15.5,
+      "l": 88.9,
+      "h": 40.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "blog/options-480.webp",
+      "blog/options-640.webp",
+      "blog/options-1280.webp"
+    ],
+    "poids": {
+      "blog/options-480.webp": 13862,
+      "blog/options-640.webp": 20008,
+      "blog/options-1280.webp": 48498
+    },
+    "media": "c.media({ nom: 'blog/options', alt: \"Cinq personnes autour d'une table de réunion\", cadrage: '51% 33%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "blog/acte": {
+    "nom": "blog/acte",
+    "source": "recu/site/signer-acte-notarie-ligne.jpg",
+    "role": "vignette",
+    "alt": "Une main signe un document",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "ef4efbb4caf982cb",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "25% 50%",
+    "sujet": {
+      "x": 0.6,
+      "y": 34.1,
+      "l": 41.2,
+      "h": 32.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 435,
+      "width": 1920,
+      "height": 1280,
+      "source": [
+        1920,
+        1920
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "blog/acte-480.webp",
+      "blog/acte-640.webp",
+      "blog/acte-1280.webp"
+    ],
+    "poids": {
+      "blog/acte-480.webp": 7826,
+      "blog/acte-640.webp": 10878,
+      "blog/acte-1280.webp": 25720
+    },
+    "media": "c.media({ nom: 'blog/acte', alt: \"Une main signe un document\", cadrage: '25% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  }
+}

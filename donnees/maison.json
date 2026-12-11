@@ -1,0 +1,79 @@
+{
+  "fenetres": [
+    {
+      "id": "vendre",
+      "etage": "Rez-de-chaussée · vitrine",
+      "titre": "Vendre",
+      "texte": "Votre bien décrit, photographié et filmé, puis diffusé sur Immoweb et Instagram. Visites, offres et compromis : nous vous accompagnons jusqu'à l'acte.",
+      "prix": "Forfait HTVA",
+      "prixNote": "Renseignement urbanistique offert si la vente se fait",
+      "page": "services",
+      "ancre": "vendre",
+      "lien": "Vendre avec E-mmo"
+    },
+    {
+      "id": "estimer",
+      "etage": "Rez-de-chaussée",
+      "titre": "Estimer",
+      "texte": "Connaître la valeur de votre bien avant de décider de le vendre ou de le louer.",
+      "prix": "0 €",
+      "prixNote": "Gratuite et sans engagement",
+      "page": "contact",
+      "params": "sujet=estimation",
+      "lien": "Demander l'estimation"
+    },
+    {
+      "id": "louer",
+      "etage": "Bel étage · gauche",
+      "titre": "Louer",
+      "texte": "Appartements, maisons, bureaux : nous cherchons le locataire, organisons les visites, rédigeons et enregistrons le bail.",
+      "prix": "1 mois de loyer",
+      "prixNote": "HTVA · bail rédigé et enregistré : 100 € HTVA",
+      "page": "services",
+      "ancre": "louer",
+      "lien": "Louer avec E-mmo"
+    },
+    {
+      "id": "gerer",
+      "etage": "Bel étage · centre",
+      "titre": "Gestion locative",
+      "texte": "Pour les propriétaires qui veulent louer sans s'en occuper : nous suivons le bien loué et le locataire à votre place.",
+      "prix": "Un seul contact",
+      "prixNote": "Pour le bien, le locataire et le bail",
+      "page": "services",
+      "ancre": "gerer",
+      "lien": "La gestion locative"
+    },
+    {
+      "id": "conciergerie",
+      "etage": "Bel étage · droite",
+      "titre": "Conciergerie immobilière",
+      "texte": "Interventions coordonnées, travaux et entretien suivis, visites de contrôle, aide aux changements d'occupants.",
+      "prix": "4 missions",
+      "prixNote": "Pour les biens loués ou temporairement inoccupés",
+      "page": "services",
+      "ancre": "gerer",
+      "lien": "La conciergerie"
+    },
+    {
+      "id": "conseils",
+      "etage": "Combles",
+      "titre": "Conseils",
+      "texte": "Consultations, analyses du marché et articles sur l'achat, la location et l'investissement à Bruxelles.",
+      "prix": "11 articles",
+      "prixNote": "Signés Angelique Liakos, pour l'agence",
+      "page": "conseils",
+      "lien": "Lire les conseils"
+    },
+    {
+      "id": "porte",
+      "etage": "La porte",
+      "titre": "Pousser la porte",
+      "texte": "Rue du Luxembourg 16b, 1000 Bruxelles, à deux pas de la place du Luxembourg.",
+      "prix": "+32 486 13 92 59",
+      "prixNote": "info@e-mmo.be · WhatsApp",
+      "page": "contact",
+      "lien": "Nous contacter"
+    }
+  ]
+}

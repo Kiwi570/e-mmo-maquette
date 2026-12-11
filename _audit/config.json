@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.e-mmo.be",
+  "pagesTypes": ["/", "/services", "/honoraires", "/conseils"],
+  "effets": ["fenetres", "lumiere-cle", "cle-qui-avance", "coches", "cachet-ipi", "affiches", "maison-trace", "metre", "cle-tourne", "ticket", "tampon-offert", "onde-carte", "crochet", "une"],
+  "lieuxReels": ["Bruxelles", "Rue du Luxembourg", "Rue du Congrès", "place du Luxembourg", "Belgique", "Wallonie", "Flandre"],
+  "momentGestes": [".maison-bouton--louer", ".maison-bouton--porte", ".maison-bouton--conseils"]
+}
