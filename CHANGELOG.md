@@ -1,5 +1,11 @@
 # Journal des versions · E-mmo maquette
 
+## v2 · 11 décembre 2026
+
+- **Accueil, la maison** : elle s'allume maintenant au défilement. La section reste collée à l'écran pendant environ cinq écrans de défilement ; à chaque palier, la fenêtre suivante s'allume et sa fiche présente le métier et son prix (vente, estimation, location, gestion locative, conciergerie, conseils, puis la porte qui s'ouvre sur le contact). Une barre de progression et un compteur « 3 / 7 » montrent où l'on en est. Le clic ou le toucher sur une fenêtre marche toujours : il l'allume et affiche sa fiche. La démonstration automatique est retirée : c'est le défilement qui fait avancer.
+- L'en-tête se cache pendant la scène et la barre du téléphone aussi, pour laisser toute la place à la maison et à sa fiche.
+- Sans JavaScript, la maison et les sept fiches restent lisibles dans une section normale.
+
 ## v1 · 11 décembre 2026
 
 Première version, direction « La maison bruxelloise ».

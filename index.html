@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#EEEDE8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -123,12 +123,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
 </section>
-<section class="maison ecran" id="maison" data-moment data-masque-barre aria-labelledby="maison-titre">
+<section class="maison" id="maison" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="maison-titre">
+  <div class="maison-cadre" data-collant>
   <div class="maison-tete">
-    <p class="surtitre">Une maison, six métiers</p>
+    <p class="surtitre masque-ecran-bas">Une maison, six métiers</p>
     <h2 id="maison-titre" data-anime="lignes">Allumez la maison.</h2>
     <p class="maison-texte masque-ecran-bas">Chaque fenêtre, un métier de l&#39;agence et ce qu&#39;il coûte.</p>
-    <p class="maison-aide"><span class="aide-souris">Cliquez sur une fenêtre, ou sur la porte.</span><span class="aide-toucher">Touchez une fenêtre, ou la porte.</span></p>
+    <p class="maison-aide"><span class="aide-souris">Faites défiler : la maison s&#39;allume, fenêtre après fenêtre. Ou cliquez sur une fenêtre.</span><span class="aide-toucher">Faites défiler : la maison s&#39;allume, fenêtre après fenêtre. Ou touchez une fenêtre.</span></p>
+    <p class="maison-progres" aria-hidden="true"><span class="maison-progres-barre"></span><span class="maison-progres-n"><span data-etape-n>1</span>&nbsp;/&nbsp;7</span></p>
   </div>
   <div class="maison-dessin" data-effet="fenetres" data-allumees="vendre" role="group" aria-label="La maison E-mmo : une fenêtre par métier">
     <svg class="maison-svg" data-audit-ignorer viewBox="0 0 600 760" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
@@ -256,6 +258,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="fiche-note">info@e-mmo.be · WhatsApp</p>
       <p class="fiche-lien"><a href="/contact" class="bouton bouton--clair" data-libelle="Contact">Nous contacter</a></p>
     </article>
+  </div>
   </div>
 </section>
 <section class="etapes" id="etapes">

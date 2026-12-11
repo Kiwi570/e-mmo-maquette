@@ -1,49 +1,53 @@
 /* Effets propres à E-mmo. Le socle gère ouverture, voile, en-tête, menu, boucles, mesures et bibliothèque d'effets.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-/* ---------- Le moment : la maison ---------- */
+/* ---------- Le moment : la maison qui s'allume au défilement ---------- */
+/* Scène collante (section haute, cadre sticky) : chaque palier du défilement allume la fenêtre suivante et présente
+   son métier. Un clic sur une fenêtre l'allume et montre sa fiche, sans casser la suite du défilement. */
 function maison() {
   const dessin = $('[data-effet="fenetres"]');
   if (!dessin) return;
   const section = dessin.closest('section');
   const boutons = $$('[data-fenetre]', dessin);
   const fiches = new Map($$('[data-fiche]', section).map((f) => [f.dataset.fiche, f]));
-  const allumees = new Set((dessin.dataset.allumees || '').split(' ').filter(Boolean));
-  let demo = true, minuterie = 0, tour = 0;
-  const ORDRE = ['vendre', 'louer', 'estimer', 'gerer', 'conciergerie', 'conseils', 'porte'];
+  const ORDRE = boutons.map((b) => b.dataset.fenetre).sort((a, b) => ['vendre', 'estimer', 'louer', 'gerer', 'conciergerie', 'conseils', 'porte'].indexOf(a) - ['vendre', 'estimer', 'louer', 'gerer', 'conciergerie', 'conseils', 'porte'].indexOf(b));
+  const manuelles = new Set();
+  const compteur = $('[data-etape-n]', section), progres = $('.maison-progres', section);
+  let palier = 0;
 
-  function choisir(id) {
-    allumees.add(id);
-    dessin.dataset.allumees = [...allumees].join(' ');
+  function montrer(id) {
     dessin.dataset.active = id;
     boutons.forEach((b) => b.setAttribute('aria-pressed', b.dataset.fenetre === id ? 'true' : 'false'));
     fiches.forEach((f, k) => f.classList.toggle('actif', k === id));
+    if (compteur) compteur.textContent = String(ORDRE.indexOf(id) + 1);
   }
-  dessin.dataset.active = 'vendre';
-
-  function stopDemo() { demo = false; clearTimeout(minuterie); }
-  boutons.forEach((b) => b.addEventListener('click', () => { stopDemo(); choisir(b.dataset.fenetre); }));
-  dessin.addEventListener('pointerdown', stopDemo, { once: true });
-  dessin.addEventListener('focusin', stopDemo, { once: true });
-
-  /* Démonstration : ne part que si le visiteur s'attarde (scène visible aux trois cinquièmes pendant 1,8 s),
-     allume une fenêtre après l'autre, et s'arrête définitivement au premier geste. */
-  function suivante() {
-    if (!demo) return;
-    tour = (tour + 1) % ORDRE.length;
-    choisir(ORDRE[tour]);
-    minuterie = setTimeout(suivante, 2600);
+  function allumer(i) {
+    const s = new Set([...ORDRE.slice(0, i + 1), ...manuelles]);
+    dessin.dataset.allumees = [...s].join(' ');
   }
-  let attente = 0;
-  new IntersectionObserver(([e]) => {
-    clearTimeout(attente); clearTimeout(minuterie);
-    if (e.isIntersecting && demo) attente = setTimeout(suivante, 1800);
-  }, { threshold: 0.6 }).observe(dessin);
+  function aller(i) { palier = i; allumer(i); montrer(ORDRE[i]); }
+  boutons.forEach((b) => b.addEventListener('click', () => {
+    manuelles.add(b.dataset.fenetre);
+    allumer(palier);
+    montrer(b.dataset.fenetre);
+  }));
+  aller(0);
+
+  if (window.ScrollTrigger) {
+    const lire = (st) => {
+      const p = st.progress;
+      if (progres) progres.style.setProperty('--p', p.toFixed(4));
+      /* Zone morte de 3 % au début, puis un palier par fenêtre. */
+      const i = Math.max(0, Math.min(ORDRE.length - 1, Math.floor(((p - 0.03) / 0.94) * ORDRE.length)));
+      if (i !== palier) aller(i);
+    };
+    window.ScrollTrigger.create({ trigger: section, start: 'top top', end: 'bottom bottom', invalidateOnRefresh: true, onUpdate: lire, onRefresh: lire });
+  }
 
   /* Étoiles qui scintillent, réverbère qui grésille : seulement à l'écran. */
   const etoiles = $$('.m-etoile', dessin), halo = $('.m-halo', dessin);

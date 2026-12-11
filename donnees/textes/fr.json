@@ -80,8 +80,8 @@
       "surtitre": "Une maison, six métiers",
       "titre": "Allumez la maison.",
       "texte": "Chaque fenêtre, un métier de l'agence et ce qu'il coûte.",
-      "aideSouris": "Cliquez sur une fenêtre, ou sur la porte.",
-      "aideToucher": "Touchez une fenêtre, ou la porte.",
+      "aideSouris": "Faites défiler : la maison s'allume, fenêtre après fenêtre. Ou cliquez sur une fenêtre.",
+      "aideToucher": "Faites défiler : la maison s'allume, fenêtre après fenêtre. Ou touchez une fenêtre.",
       "region": "La maison E-mmo : une fenêtre par métier",
       "affiche": "À VENDRE",
       "afficheLouer": "À LOUER"

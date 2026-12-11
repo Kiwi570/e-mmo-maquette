@@ -1,8 +1,8 @@
-# E-mmo · maquette (v1)
+# E-mmo · maquette (v2)
 
 Maquette du nouveau site d'E-mmo, agence immobilière agréée IPI à Bruxelles. Adresse : https://e-mmo-maquette.vercel.app
 
-Direction « La maison bruxelloise » : pierre claire, marine et sable du logo, brique pour les boutons. Titres en Gloock, texte en Schibsted Grotesk. Sur l'accueil, la façade d'une maison bruxelloise s'allume fenêtre par fenêtre : un métier de l'agence et son prix par fenêtre, la porte mène au contact.
+Direction « La maison bruxelloise » : pierre claire, marine et sable du logo, brique pour les boutons. Titres en Gloock, texte en Schibsted Grotesk. Sur l'accueil, la façade d'une maison bruxelloise s'allume fenêtre par fenêtre au défilement (ou au toucher) : un métier de l'agence et son prix par fenêtre, la porte mène au contact.
 
 Pages : accueil, services, honoraires, conseils, contact, page introuvable (404).
 

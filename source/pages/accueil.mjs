@@ -27,12 +27,14 @@ export default (c) => {
   ${c.media({ nom: 'grok/ouverture', alt: c.s('accueil.hero.alt'), cadrage: '38% 55%', cadrageMobile: '35% 55%', priorite: true, classe: 'ouv-media', sizes: '(max-width: 760px) 100vw, 48vw', attrs: 'data-iris-centre data-effet="lumiere-cle"' })}
 </section>
 
-<section class="maison ecran" id="maison" data-moment data-masque-barre aria-labelledby="maison-titre">
+<section class="maison" id="maison" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="maison-titre">
+  <div class="maison-cadre" data-collant>
   <div class="maison-tete">
-    <p class="surtitre">${c.t('accueil.maison.surtitre')}</p>
+    <p class="surtitre masque-ecran-bas">${c.t('accueil.maison.surtitre')}</p>
     <h2 id="maison-titre" data-anime="lignes">${c.t('accueil.maison.titre')}</h2>
     <p class="maison-texte masque-ecran-bas">${c.t('accueil.maison.texte')}</p>
     <p class="maison-aide"><span class="aide-souris">${c.t('accueil.maison.aideSouris')}</span><span class="aide-toucher">${c.t('accueil.maison.aideToucher')}</span></p>
+    <p class="maison-progres" aria-hidden="true"><span class="maison-progres-barre"></span><span class="maison-progres-n"><span data-etape-n>1</span>&nbsp;/&nbsp;${F.length}</span></p>
   </div>
   <div class="maison-dessin" data-effet="fenetres" data-allumees="vendre" role="group" aria-label="${c.s('accueil.maison.region')}">
     ${facade({ vendre: c.s('accueil.maison.affiche'), louer: c.s('accueil.maison.afficheLouer') })}
@@ -47,6 +49,7 @@ export default (c) => {
       <p class="fiche-note">${f.prixNote}</p>
       <p class="fiche-lien">${c.lien(f.page, { ancre: f.ancre || '', params: f.params || '', classe: 'bouton bouton--clair', texte: f.lien })}</p>
     </article>`)}
+  </div>
   </div>
 </section>
 

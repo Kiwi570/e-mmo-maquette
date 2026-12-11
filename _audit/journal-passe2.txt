@@ -1,13 +1,10 @@
 … mesures
-  21/117
-  49/117
-  81/117
-  103/117
-  fait en 138 s
+  17/39
+  fait en 60 s
 … mesures:balayage
-  fait en 28 s
+  fait en 9 s
 … ecran
-  fait en 8 s
+  fait en 3 s
 
-Échecs : 0 · À regarder : 9 · Non lancé : 0
-Rapport : /home/claude/e-mmo-maquette/_audit/rapport/rapport.md (passe 20261211-172220-complet-cible-partiel)
+Échecs : 0 · À regarder : 2 · Non lancé : 0
+Rapport : /home/claude/e-mmo-maquette/_audit/rapport/rapport.md (passe 20261211-191622-complet-cible-partiel)
