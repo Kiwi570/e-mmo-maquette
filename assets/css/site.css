@@ -38,7 +38,7 @@ section { position: relative; }
 .fond-marine { --fond: var(--marine); --texte: var(--pierre); background: var(--fond); color: var(--texte); }
 .fond-marine .surtitre { color: var(--sable); }
 .fond-marine .bouton--contour { color: var(--pierre); }
-:where(.etapes, .confiance, .conseils-accueil, .bailleurs, .biens, .fin) { padding: clamp(72px, 11vw, 150px) var(--gouttiere); }
+:where(.etapes, .confiance, .conseils-accueil, .bailleurs, .biens, .fin) { padding: clamp(64px, 8.5vw, 120px) var(--gouttiere); }
 
 /* En-tête et menu. */
 [data-entete] { background: var(--pierre); border-bottom: 1px solid color-mix(in srgb, var(--marine) 10%, transparent); }
@@ -371,7 +371,7 @@ html.js[data-arrivee="intro"]:not(.secours) .page-anime, html.js[data-arrivee="v
 @media (max-width: 760px) { .introuvable { align-content: end; } }
 
 /* ---------- Pages intérieures : sections ---------- */
-:where(.sv-vendre, .sv-louer, .sv-gerer, .sv-investir, .bande-fin, .grille, .calcul, .offert, .carte-fin, .articles, .question, .formulaire-section, .agrement) { padding: clamp(64px, 10vw, 140px) var(--gouttiere); }
+:where(.sv-vendre, .sv-louer, .sv-gerer, .sv-investir, .bande-fin, .grille, .calcul, .offert, .carte-fin, .articles, .question, .formulaire-section, .agrement) { padding: clamp(60px, 8.5vw, 120px) var(--gouttiere); }
 .sv-texte { max-width: 38rem; }
 .grand-prix--petit { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.8rem); }
 .prix-ligne { display: grid; gap: 4px; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--ligne); }
@@ -391,20 +391,22 @@ html.js[data-arrivee="intro"]:not(.secours) .page-anime, html.js[data-arrivee="v
 .metre i:nth-child(odd) { background: #F1C232; }
 @media (max-width: 760px) { .sv-vendre { grid-template-columns: minmax(0, 1fr); } .sv-estimer { grid-template-columns: minmax(0, 1fr); } .sv-media-petit { aspect-ratio: 16 / 9; } }
 
-.sv-louer { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr) auto; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.sv-louer { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
 .sv-louer-media { aspect-ratio: 4 / 5; }
 .puces { display: flex; flex-wrap: wrap; gap: 8px; }
 .puces span { padding: 8px 16px; border-radius: 999px; background: var(--pierre); font-weight: 600; }
-.sv-louer-prix { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; margin: 1.4rem 0; padding: 1.2rem 0; border-block: 1px solid var(--ligne); }
+.sv-louer-prix { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; row-gap: 14px; gap: 20px; margin: 1.4rem 0; padding: 1.2rem 0; border-block: 1px solid var(--ligne); }
 .sv-louer-prix p { margin: 0; }
-.serrure { width: clamp(110px, 12vw, 170px); color: var(--marine); }
+.serrure { width: clamp(64px, 6vw, 84px); color: var(--marine); }
 .serrure-svg { width: 100%; height: auto; display: block; overflow: visible; }
 .serrure-plaque { fill: #C9A45C; }
 .serrure-trou { fill: var(--marine); }
 .serrure-cle { transform-box: view-box; transform-origin: 60px 52px; transform: rotate(var(--tour, 0deg)); }
 .serrure-anneau { fill: none; stroke: var(--brique); stroke-width: 6; }
 .serrure-tige { fill: var(--brique); }
-@media (max-width: 899px) { .sv-louer { grid-template-columns: minmax(0, 1fr); } .sv-louer-media { aspect-ratio: 16 / 10; order: 2; } .serrure { width: 96px; order: -1; } }
+@media (max-width: 899px) { .sv-louer { grid-template-columns: minmax(0, 1fr); } .sv-louer-media { aspect-ratio: 16 / 10; order: 2; } .serrure { width: 60px; } }
+.sv-louer-prix > :last-child { grid-column: 2; }
+.serrure { grid-row: span 2; align-self: start; }
 
 .sv-gerer-tete { max-width: 44rem; margin-bottom: clamp(32px, 5vw, 56px); }
 .missions { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
@@ -514,3 +516,60 @@ main > section { overflow-x: clip; }
 .pistes li { overflow-wrap: anywhere; font-size: clamp(1.25rem, 1.05rem + .8vw, 1.8rem); }
 @media (max-width: 899px) and (min-height: 940px) { .maison-dessin { width: min(100%, calc((100svh - 480px) * .79)); } }
 @media (max-width: 899px) and (max-height: 700px) { .maison-aide { display: none; } .maison-dessin { width: min(100%, calc((100svh - 330px) * .79)); min-width: 170px; } .fiche-note { font-size: .82rem; margin-bottom: .5rem; } .fiche h3 { font-size: 1.45rem; } .fiche-prix { font-size: 1.6rem; } }
+
+/* ---------- v3 : système d'illustration dessiné ---------- */
+.grand-prix--moyen { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem); }
+.tuile { position: relative; display: grid; place-items: center; aspect-ratio: 3 / 2; border-radius: var(--rayon); margin-bottom: 14px; background: var(--marine); color: var(--sable); overflow: hidden; }
+.tuile--louer { background: var(--brique); color: #F6E7D8; }
+.tuile--investir { background: #6A5938; color: #F2E6C8; }
+.tuile--reglementation { background: #2F4A3C; color: #DCE8DF; }
+.tuile::before { content: ''; position: absolute; inset: auto -20% -60% auto; width: 70%; aspect-ratio: 1; border-radius: 50%; background: currentColor; opacity: .07; }
+.tuile .picto { width: min(40%, 130px); height: auto; overflow: visible; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.picto path { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.tuile-rubrique { position: absolute; left: 14px; bottom: 12px; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+html.js:not(.secours):not([data-arrivee="retour"]) [data-anime="cascade"] .picto path { stroke-dasharray: 170; stroke-dashoffset: 170; transition: stroke-dashoffset 1.2s cubic-bezier(.4, .1, .2, 1) .35s; }
+html.js:not(.secours):not([data-arrivee="retour"]) [data-anime="cascade"].vu .picto path { stroke-dashoffset: 0; }
+@media (hover: hover) { :is(.carte-article, .article):hover .tuile .picto { transform: scale(1.08) rotate(-3deg); } }
+.article-tuile { aspect-ratio: 1; margin: 0; }
+.article-tuile .picto { width: 44%; }
+.liste-articles .article { grid-template-columns: minmax(0, .45fr) minmax(0, 1.55fr); }
+@media (max-width: 520px) { .liste-articles .article { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; } .article p:not(.carte-article-meta):not(.article-autrice) { font-size: .92rem; } }
+.mission-tete { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.mission-tete .mission-n { margin: 0; }
+.mission-picto { width: 52px; height: 52px; color: var(--sable); }
+html.js:not(.secours):not([data-arrivee="retour"]) .missions[data-anime="cascade"] .picto path { stroke-dasharray: 170; stroke-dashoffset: 170; }
+html.js:not(.secours):not([data-arrivee="retour"]) .missions[data-anime="cascade"].vu .picto path { stroke-dashoffset: 0; }
+
+/* Contact : plan clair, comme un plan de quartier. */
+.plan { background: #E3E1DA; box-shadow: 0 20px 50px rgba(31, 43, 64, .12); }
+.plan-ilots path { fill: #D3CEC2; }
+.plan-place { fill: #B9CDB9; }
+.plan-rue { stroke: #FBFAF6; stroke-width: 12; }
+.plan-rue--principale { stroke: var(--sable); stroke-width: 16; }
+.plan-texte { fill: var(--marine); }
+.plan-texte--place { fill: #2F4A3C; }
+.plan-coeur { stroke: #FBFAF6; }
+.plan-etiquette rect { fill: var(--marine); }
+.plan-etiquette text { fill: var(--pierre); }
+
+/* Biens : affiches qui se chevauchent moins sur téléphone. */
+@media (max-width: 760px) { .affiches { height: 330px; } .affiche { width: 66%; } .affiche--1 { left: 0; top: 0; } .affiche--2 { right: 0; bottom: 0; } }
+
+/* Fond clair pour les bandes de fin qui touchaient le pied marine. */
+.question.fond-pierre .bouton--contour, .agrement.fond-pierre .bouton--contour { color: var(--marine); }
+.agrement.fond-pierre .agrement-maison { color: var(--brique); }
+
+/* La maison : la lumière s'allume en douceur et déborde sur la façade. */
+.m-lumiere, .m-dedans { transition: opacity .55s ease; }
+.m-porte .m-dedans { transition: none; }
+.m-halo-fen { fill: url(#m-halo-g); opacity: 0; transition: opacity .8s ease; pointer-events: none; }
+.maison-dessin[data-allumees~="vendre"] [data-f="vendre"] .m-halo-fen, .maison-dessin[data-allumees~="estimer"] [data-f="estimer"] .m-halo-fen,
+.maison-dessin[data-allumees~="louer"] [data-f="louer"] .m-halo-fen, .maison-dessin[data-allumees~="gerer"] [data-f="gerer"] .m-halo-fen,
+.maison-dessin[data-allumees~="conciergerie"] [data-f="conciergerie"] .m-halo-fen, .maison-dessin[data-allumees~="conseils"] [data-f="conseils"] .m-halo-fen { opacity: .5; }
+html.js .fiche.actif h3 { animation: titre-entre .5s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes titre-entre { from { clip-path: inset(0 0 100% 0); transform: translateY(.3em); } to { clip-path: inset(-10% -5% -20% 0); transform: none; } }
+
+/* Étapes : l'étape où se trouve la clé est mise en avant. */
+.etape { padding: 12px 14px; margin: -12px -14px; border-radius: var(--rayon); transition: background-color .3s ease; }
+.etape.actif { background: var(--pierre-2); }
+.etape.actif .etape-n { color: var(--brique-2); }

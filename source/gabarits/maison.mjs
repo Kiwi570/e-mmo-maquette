@@ -54,6 +54,7 @@ function fenetre(cle, affiches) {
   const affiche = cle === 'vendre' ? affiches.vendre : cle === 'louer' ? affiches.louer : '';
   const ax = cle === 'vendre' ? o.x + 10 : o.x + 10, ay = cle === 'vendre' ? o.y + 54 : o.y + 60, aw = cle === 'vendre' ? 70 : 70, ah = 34;
   return `<g class="m-fen" data-f="${cle}">
+    <ellipse class="m-halo-fen" cx="${o.x + o.w / 2}" cy="${o.y + o.h / 2}" rx="${o.w * 0.95}" ry="${o.h * 0.8}"/>
     <rect class="m-cadre" x="${o.x - 6}" y="${o.y - 6}" width="${o.w + 12}" height="${o.h + 12}" rx="${cle === 'conseils' ? 4 : 3}"/>
     <rect class="m-vitre" x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}"/>
     <rect class="m-lumiere" x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}"/>

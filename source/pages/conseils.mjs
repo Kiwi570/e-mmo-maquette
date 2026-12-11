@@ -1,5 +1,6 @@
 /* Conseils : ouverture magazine (la Une), puis les articles par sujet (filtres gardés dans l'adresse). */
 import { html } from '../../outils/gabarit.mjs';
+import { picto } from '../gabarits/pictos.mjs';
 
 export const page = { cle: 'conseils', fichier: 'conseils', imagePartage: 'grok/journaux-1280.webp' };
 
@@ -36,7 +37,7 @@ export default (c) => {
   </div>
   <ul class="liste-articles" data-anime="cascade">
     ${D.articles.map((a) => html`<li class="article" id="article-${a.id}" data-rubrique-article="${a.rubrique}">
-      ${c.media({ nom: a.image, alt: '', classe: 'article-media', sizes: '(max-width: 760px) 100vw, 24vw' })}
+      <div class="tuile tuile--${a.rubrique} article-tuile" data-visuel>${picto(a.picto)}</div>
       <div>
         <p class="carte-article-meta"><span>${a.dateTexte}</span> · <span>${D.rubriques.find((r) => r.id === a.rubrique).nom}</span></p>
         <h3>${a.titre}</h3>
@@ -48,7 +49,7 @@ export default (c) => {
   <p class="articles-vide" hidden>${c.t('conseils.liste.vide')}</p>
 </section>
 
-<section class="question fond-marine" id="question">
+<section class="question fond-pierre" id="question">
   <h2 data-anime="lignes">${c.t('conseils.question.titre')}</h2>
   <p data-anime>${c.t('conseils.question.texte')}</p>
   <p class="question-actions">

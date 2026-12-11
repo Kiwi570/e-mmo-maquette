@@ -1,5 +1,18 @@
 # Journal des versions · E-mmo maquette
 
+## v3 · 11 décembre 2026
+
+Audit complet de l'expérience (parcours, organisation, visuels, animations, fluidité) et ajustements.
+
+- **Un seul système d'illustration, dessiné** : les photos de banque d'images du blog (gens en réunion, billets, bureaux) sont retirées. Chaque article a maintenant une tuile de couleur avec son pictogramme au trait (clé, contrat, courbe, balance, deux maisons, pièces, point d'interrogation, registre, porte, stylo, alerte), dans la famille de la maison du logo ; le pictogramme se dessine à l'apparition et bouge au survol. Les couleurs de tuile suivent le sujet : Acheter marine, Louer brique, Investir sable, Règles vert.
+- **Accueil, conseils** : les trois articles mis en avant sont pris dans trois sujets différents (acheter, règles, louer) au lieu de trois articles « Acheter ».
+- **La maison** : la lumière s'allume en douceur et déborde en halo chaud sur la façade ; le titre de chaque fiche arrive avec un léger mouvement.
+- **Une vente, étape par étape** : l'étape où se trouve la clé est mise en avant pendant le défilement.
+- **Services** : les quatre missions de gestion ont leur pictogramme (calendrier, rouleau, œil, flèches) ; le bloc « Louer » passe sur deux colonnes, la serrure à côté des prix, les prix l'un sous l'autre.
+- **Contact** : le plan du quartier devient un plan clair (rues blanches, place verte, repère brique qui pulse), plus lisible et plus élégant.
+- **Rythme** : espaces entre sections resserrés ; les bandes de fin des pages Conseils et Contact passent en clair pour ne plus se confondre avec le pied de page marine ; sur téléphone, les deux affiches « À vendre » et « À louer » ne se cachent plus leur numéro.
+- Les pages sont plus courtes sur téléphone (tuiles à la place des grandes photos).
+
 ## v2 · 11 décembre 2026
 
 - **Accueil, la maison** : elle s'allume maintenant au défilement. La section reste collée à l'écran pendant environ cinq écrans de défilement ; à chaque palier, la fenêtre suivante s'allume et sa fiche présente le métier et son prix (vente, estimation, location, gestion locative, conciergerie, conseils, puis la porte qui s'ouvre sur le contact). Une barre de progression et un compteur « 3 / 7 » montrent où l'on en est. Le clic ou le toucher sur une fenêtre marche toujours : il l'allume et affiche sa fiche. La démonstration automatique est retirée : c'est le défilement qui fait avancer.

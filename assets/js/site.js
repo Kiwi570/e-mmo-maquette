@@ -1,6 +1,6 @@
 /* Effets propres à E-mmo. Le socle gère ouverture, voile, en-tête, menu, boucles, mesures et bibliothèque d'effets.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -75,8 +75,9 @@ function cleQuiAvance() {
   const cle = $('[data-effet="cle-qui-avance"]');
   if (!cle || !gsap || !window.ScrollTrigger) return;
   const rail = cle.closest('.etapes-rail'), trait = $('.etapes-trait-plein', rail), section = rail.closest('section');
-  let course = 0;
-  const mesurer = () => { course = Math.max(0, rail.offsetHeight - cle.offsetHeight); };
+  const etapes = $$('.etape', rail);
+  let course = 0, hauts = [], active = -1;
+  const mesurer = () => { course = Math.max(0, rail.offsetHeight - cle.offsetHeight); hauts = etapes.map((li) => li.offsetTop); };
   mesurer();
   window.ScrollTrigger.create({
     trigger: section, start: 'top 60%', end: 'bottom 70%', scrub: 0.6, invalidateOnRefresh: true,
@@ -86,6 +87,10 @@ function cleQuiAvance() {
       cle.style.setProperty('--cle-y', `${(p * course).toFixed(1)}px`);
       cle.style.setProperty('--cle-r', `${(p * 360).toFixed(1)}deg`);
       trait.style.setProperty('--avance', p.toFixed(4));
+      const y = p * course + cle.offsetHeight / 2;
+      let i = -1; hauts.forEach((h, k) => { if (h <= y + 8) i = k; });
+      if (p <= 0.001) i = -1;
+      if (i !== active) { active = i; etapes.forEach((li, k) => li.classList.toggle('actif', k === i)); }
     },
   });
 }

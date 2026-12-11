@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#EEEDE8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -150,12 +150,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <rect class="m-pierre" x="52" y="512" width="496" height="12" rx="2"/>
   <g class="m-deco"><rect class="m-cadre" x="119" y="144" width="82" height="132" rx="3"/><rect class="m-vitre" x="125" y="150" width="70" height="120"/><path class="m-croisillon" d="M160 150 V270 M125 196 H195"/></g><g class="m-deco"><rect class="m-cadre" x="259" y="144" width="82" height="132" rx="3"/><rect class="m-vitre" x="265" y="150" width="70" height="120"/><path class="m-croisillon" d="M300 150 V270 M265 196 H335"/><path class="m-rideau" d="M265 150 h22 c-6 40 -2 80 4 120 h-26 z M335 150 h-22 c6 40 2 80 -4 120 h26 z"/></g><g class="m-deco"><rect class="m-cadre" x="399" y="144" width="82" height="132" rx="3"/><rect class="m-vitre" x="405" y="150" width="70" height="120"/><path class="m-croisillon" d="M440 150 V270 M405 196 H475"/></g>
   <g class="m-fen" data-f="conseils">
+    <ellipse class="m-halo-fen" cx="300" cy="85" rx="57" ry="40"/>
     <rect class="m-cadre" x="264" y="54" width="72" height="62" rx="4"/>
     <rect class="m-vitre" x="270" y="60" width="60" height="50"/>
     <rect class="m-lumiere" x="270" y="60" width="60" height="50"/>
     <g class="m-dedans"><path d="M300 74 v10 m-9 0 h18 l-4 10 h-10 z"/></g>
     <path class="m-croisillon" d="M300 60 V110"/>
   </g><g class="m-fen" data-f="louer">
+    <ellipse class="m-halo-fen" cx="160" cy="397" rx="85.5" ry="120"/>
     <rect class="m-cadre" x="109" y="316" width="102" height="162" rx="3"/>
     <rect class="m-vitre" x="115" y="322" width="90" height="150"/>
     <rect class="m-lumiere" x="115" y="322" width="90" height="150"/>
@@ -163,18 +165,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <path class="m-croisillon" d="M160 322 V472 M115 374 H205"/>
     <g class="m-affiche"><rect x="125" y="382" width="70" height="34" rx="2"/><text x="160" y="397" text-anchor="middle" class="m-affiche-titre">À LOUER</text><text x="160" y="409" text-anchor="middle" class="m-affiche-tel">E-MMO · 0486 13 92 59</text></g>
   </g><g class="m-fen" data-f="gerer">
+    <ellipse class="m-halo-fen" cx="300" cy="397" rx="85.5" ry="120"/>
     <rect class="m-cadre" x="249" y="316" width="102" height="162" rx="3"/>
     <rect class="m-vitre" x="255" y="322" width="90" height="150"/>
     <rect class="m-lumiere" x="255" y="322" width="90" height="150"/>
     <g class="m-dedans"><rect x="269" y="426" width="62" height="5"/><rect x="275" y="431" width="4" height="32"/><rect x="321" y="431" width="4" height="32"/><path d="M289 426 v-16 h22 v16"/><circle cx="300" cy="362" r="9"/><path d="M300 371 v14"/></g>
     <path class="m-croisillon" d="M300 322 V472 M255 374 H345"/>
   </g><g class="m-fen" data-f="conciergerie">
+    <ellipse class="m-halo-fen" cx="440" cy="397" rx="85.5" ry="120"/>
     <rect class="m-cadre" x="389" y="316" width="102" height="162" rx="3"/>
     <rect class="m-vitre" x="395" y="322" width="90" height="150"/>
     <rect class="m-lumiere" x="395" y="322" width="90" height="150"/>
     <g class="m-dedans"><path d="M421 472 L435 388 M447 472 L459 388 M426 444 H451 M429 422 H454 M432 402 H457" fill="none" stroke-width="4"/></g>
     <path class="m-croisillon" d="M440 322 V472 M395 374 H485"/>
   </g><g class="m-fen" data-f="vendre">
+    <ellipse class="m-halo-fen" cx="160" cy="627" rx="129.2" ry="120"/>
     <rect class="m-cadre" x="86" y="546" width="148" height="162" rx="3"/>
     <rect class="m-vitre" x="92" y="552" width="136" height="150"/>
     <rect class="m-lumiere" x="92" y="552" width="136" height="150"/>
@@ -182,6 +187,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <path class="m-croisillon" d="M160 552 V702 M92 592 H228"/>
     <g class="m-affiche"><rect x="102" y="606" width="70" height="34" rx="2"/><text x="137" y="621" text-anchor="middle" class="m-affiche-titre">À VENDRE</text><text x="137" y="633" text-anchor="middle" class="m-affiche-tel">E-MMO · 0486 13 92 59</text></g>
   </g><g class="m-fen" data-f="estimer">
+    <ellipse class="m-halo-fen" cx="440" cy="627" rx="129.2" ry="120"/>
     <rect class="m-cadre" x="366" y="546" width="148" height="162" rx="3"/>
     <rect class="m-vitre" x="372" y="552" width="136" height="150"/>
     <rect class="m-lumiere" x="372" y="552" width="136" height="150"/>
@@ -340,32 +346,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <ul class="cartes-articles" data-anime="cascade">
     <li class="carte-article">
-      <figure class="media carte-article-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/blog/acheter-1280.webp" srcset="/assets/images/blog/acheter-480.webp 480w, /assets/images/blog/acheter-640.webp 640w, /assets/images/blog/acheter-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 30vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
+      <div class="tuile tuile--acheter" data-visuel><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M17 24 a7 7 0 1 1 0.01 0"/><path d="M24 24 H42"/><path d="M36 24 v6"/><path d="M31 24 v4"/></svg><span class="tuile-rubrique">Acheter</span></div>
       <p class="carte-article-meta"><span>13 août 2025</span> · <span>Angelique Liakos</span></p>
       <h3>Acheter un bien en Belgique en 2025 : ce qui change</h3>
       <p>Code civil modernisé, exigences PEB plus strictes, taux volatils, réductions de droits d&#39;enregistrement propres à chaque région : les points à vérifier avant d&#39;acheter.</p>
     </li><li class="carte-article">
-      <figure class="media carte-article-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/blog/acte-1280.webp" srcset="/assets/images/blog/acte-480.webp 480w, /assets/images/blog/acte-640.webp 640w, /assets/images/blog/acte-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 30vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <p class="carte-article-meta"><span>1er mai 2025</span> · <span>Angelique Liakos</span></p>
-      <h3>Clause suspensive de crédit : ce qui protège l&#39;acheteur</h3>
-      <p>Si le prêt hypothécaire est refusé, la vente tombe sans pénalité pour l&#39;acheteur. L&#39;article détaille les délais habituels et les attestations de refus à fournir.</p>
+      <div class="tuile tuile--reglementation" data-visuel><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 8 V40"/><path d="M15 40 H33"/><path d="M9 14 H39"/><path d="M9 14 L4 27 H14 Z"/><path d="M39 14 L34 27 H44 Z"/></svg><span class="tuile-rubrique">Règles</span></div>
+      <p class="carte-article-meta"><span>29 mars 2025</span> · <span>Angelique Liakos</span></p>
+      <h3>Lutte contre les loyers abusifs à Bruxelles</h3>
+      <p>Une ordonnance votée en commission encadre les loyers excessifs, selon la surface, la localisation et l&#39;état du bien, avec un recours pour les locataires.</p>
     </li><li class="carte-article">
-      <figure class="media carte-article-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/blog/annee-1280.webp" srcset="/assets/images/blog/annee-480.webp 480w, /assets/images/blog/annee-640.webp 640w, /assets/images/blog/annee-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 30vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <p class="carte-article-meta"><span>24 avril 2025</span> · <span>Angelique Liakos</span></p>
-      <h3>Pourquoi 2025 est une année propice pour acheter</h3>
-      <p>Selon l&#39;article, des taux hypothécaires entre 2,75 % et 3,25 % sur 25 ans, et des loyers bruxellois en hausse de 5 % en 2024 (1 321 € en moyenne).</p>
+      <div class="tuile tuile--louer" data-visuel><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M4 40 V25 L14 17 L24 25 V40 Z"/><path d="M24 40 V25 L34 17 L44 25 V40 Z"/><path d="M12 40 V32 H16 V40"/><path d="M32 40 V32 H36 V40"/></svg><span class="tuile-rubrique">Louer</span></div>
+      <p class="carte-article-meta"><span>24 mars 2025</span> · <span>Angelique Liakos</span></p>
+      <h3>La colocation en Belgique : l&#39;essentiel</h3>
+      <p>Un bail signé par tous, complété d&#39;un pacte de colocation qui fixe le partage des dépenses et les règles de vie commune.</p>
     </li>
   </ul>
 </section>

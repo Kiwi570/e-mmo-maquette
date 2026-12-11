@@ -2,6 +2,7 @@
    biens sur Immoweb, conseils, appel final. */
 import { html, brut } from '../../outils/gabarit.mjs';
 import { facade, boutons } from '../gabarits/maison.mjs';
+import { picto } from '../gabarits/pictos.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/ouverture-1280.webp' };
 
@@ -10,7 +11,7 @@ const cle = (c) => brut(`<svg class="cle-svg" viewBox="0 0 64 28" aria-hidden="t
 export default (c) => {
   const F = c.donnees.maison.fenetres;
   const E = c.donnees.etapes;
-  const A = c.donnees.articles.articles.slice(0, 3);
+  const A = ['acheter', 'reglementation', 'louer'].map((r) => c.donnees.articles.articles.find((a) => a.rubrique === r));
   const k = c.site.contact;
   return html`
 <section class="ouv ecran" id="debut">
@@ -132,7 +133,7 @@ export default (c) => {
   </div>
   <ul class="cartes-articles" data-anime="cascade">
     ${A.map((a) => html`<li class="carte-article">
-      ${c.media({ nom: a.image, alt: '', classe: 'carte-article-media', sizes: '(max-width: 760px) 100vw, 30vw' })}
+      <div class="tuile tuile--${a.rubrique}" data-visuel>${picto(a.picto)}<span class="tuile-rubrique">${c.donnees.articles.rubriques.find((r) => r.id === a.rubrique).nom}</span></div>
       <p class="carte-article-meta"><span>${a.dateTexte}</span> · <span>Angelique Liakos</span></p>
       <h3>${a.titre}</h3>
       <p>${a.resume}</p>

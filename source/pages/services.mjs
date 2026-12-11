@@ -1,5 +1,6 @@
 /* Services : ouverture « grand titre puis bandeau » (trousseau sur la pierre bleue), puis les métiers. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { picto } from '../gabarits/pictos.mjs';
 
 export const page = { cle: 'services', fichier: 'services', imagePartage: 'grok/cles-1280.webp' };
 
@@ -57,12 +58,12 @@ export default (c) => html`
     <p data-anime>${c.t('services.louer.texte')}</p>
     <p class="puces" data-anime="cascade"><span>${c.t('services.louer.t1')}</span><span>${c.t('services.louer.t2')}</span><span>${c.t('services.louer.t3')}</span></p>
     <div class="sv-louer-prix">
-      <div><p class="petit">${c.t('services.louer.prixLibelle')}</p><p class="grand-prix" data-prix>${c.t('services.louer.prix')}</p><p class="petit">${c.t('services.louer.prixNote')}</p></div>
-      <div><p class="petit">${c.t('services.louer.bailLibelle')}</p><p class="grand-prix grand-prix--petit" data-prix>${c.t('services.louer.bail')}</p></div>
+      <div class="serrure" data-effet="cle-tourne">${serrure}</div>
+      <div><p class="petit">${c.t('services.louer.prixLibelle')}</p><p class="grand-prix grand-prix--moyen" data-prix>${c.t('services.louer.prix')}</p><p class="petit">${c.t('services.louer.prixNote')}</p></div>
+      <div><p class="petit">${c.t('services.louer.bailLibelle')}</p><p class="grand-prix grand-prix--moyen" data-prix>${c.t('services.louer.bail')}</p></div>
     </div>
     <p>${c.lien('honoraires', { ancre: 'calcul', classe: 'lien-fleche', texte: c.t('services.louer.lien') })}</p>
   </div>
-  <div class="serrure" data-effet="cle-tourne">${serrure}</div>
 </section>
 
 <section class="sv-gerer fond-marine" id="gerer">
@@ -72,7 +73,7 @@ export default (c) => html`
     <p data-anime>${c.t('services.gerer.texte')}</p>
   </div>
   <ol class="missions" data-anime="cascade" data-visuel>
-    ${[1, 2, 3, 4].map((i) => html`<li class="mission"><span class="mission-n" aria-hidden="true">0${i}</span><h3>${c.t(`services.gerer.m${i}`)}</h3><p>${c.t(`services.gerer.m${i}t`)}</p></li>`)}
+    ${[['coordination', 1], ['travaux', 2], ['controle', 3], ['occupants', 4]].map(([ic, i]) => html`<li class="mission"><span class="mission-tete" aria-hidden="true">${picto(ic, 'picto mission-picto')}<span class="mission-n">0${i}</span></span><h3>${c.t(`services.gerer.m${i}`)}</h3><p>${c.t(`services.gerer.m${i}t`)}</p></li>`)}
   </ol>
 </section>
 

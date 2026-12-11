@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#EEEDE8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -171,12 +171,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p data-anime>Appartements, maisons, bureaux : nous mettons votre bien en location, organisons les visites, puis rédigeons et enregistrons le bail.</p>
     <p class="puces" data-anime="cascade"><span>Appartements</span><span>Maisons</span><span>Bureaux</span></p>
     <div class="sv-louer-prix">
-      <div><p class="petit">Mission de location</p><p class="grand-prix" data-prix>1 mois de loyer</p><p class="petit">HTVA : la commission égale le premier loyer</p></div>
-      <div><p class="petit">Bail rédigé et enregistré</p><p class="grand-prix grand-prix--petit" data-prix>100 € HTVA</p></div>
+      <div class="serrure" data-effet="cle-tourne"><svg class="serrure-svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="76" height="100" rx="10" class="serrure-plaque"/><circle cx="60" cy="52" r="9" class="serrure-trou"/><path d="M55 58 h10 l4 24 h-18 z" class="serrure-trou"/><g class="serrure-cle"><circle cx="60" cy="52" r="15" class="serrure-anneau"/><rect x="57" y="62" width="6" height="40" rx="2" class="serrure-tige"/><rect x="63" y="88" width="9" height="5" class="serrure-tige"/><rect x="63" y="96" width="6" height="5" class="serrure-tige"/></g></svg></div>
+      <div><p class="petit">Mission de location</p><p class="grand-prix grand-prix--moyen" data-prix>1 mois de loyer</p><p class="petit">HTVA : la commission égale le premier loyer</p></div>
+      <div><p class="petit">Bail rédigé et enregistré</p><p class="grand-prix grand-prix--moyen" data-prix>100 € HTVA</p></div>
     </div>
     <p><a href="/honoraires#calcul" class="lien-fleche" data-libelle="Honoraires">Calculer la commission</a></p>
   </div>
-  <div class="serrure" data-effet="cle-tourne"><svg class="serrure-svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="76" height="100" rx="10" class="serrure-plaque"/><circle cx="60" cy="52" r="9" class="serrure-trou"/><path d="M55 58 h10 l4 24 h-18 z" class="serrure-trou"/><g class="serrure-cle"><circle cx="60" cy="52" r="15" class="serrure-anneau"/><rect x="57" y="62" width="6" height="40" rx="2" class="serrure-tige"/><rect x="63" y="88" width="9" height="5" class="serrure-tige"/><rect x="63" y="96" width="6" height="5" class="serrure-tige"/></g></svg></div>
 </section>
 <section class="sv-gerer fond-marine" id="gerer">
   <div class="sv-gerer-tete">
@@ -185,7 +185,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p data-anime>La gestion locative s&#39;adresse aux propriétaires qui veulent louer sans s&#39;en occuper. La conciergerie immobilière prend soin du bien lui-même, qu&#39;il soit loué ou temporairement inoccupé.</p>
   </div>
   <ol class="missions" data-anime="cascade" data-visuel>
-    <li class="mission"><span class="mission-n" aria-hidden="true">01</span><h3>Coordination des interventions</h3><p>Un artisan à faire venir, un accès à organiser : nous coordonnons.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">02</span><h3>Suivi des travaux et de l&#39;entretien</h3><p>Les travaux avancent, l&#39;entretien est fait : nous suivons.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">03</span><h3>Visites de contrôle</h3><p>Nous passons voir le bien, loué ou vide.</p></li><li class="mission"><span class="mission-n" aria-hidden="true">04</span><h3>Changements d&#39;occupants</h3><p>Un départ, une arrivée : nous vous assistons.</p></li>
+    <li class="mission"><span class="mission-tete" aria-hidden="true"><svg class="picto mission-picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 12 H40 V40 H8 Z"/><path d="M8 20 H40"/><path d="M16 8 V14"/><path d="M32 8 V14"/><path d="M17 30 L22 35 L31 26"/></svg><span class="mission-n">01</span></span><h3>Coordination des interventions</h3><p>Un artisan à faire venir, un accès à organiser : nous coordonnons.</p></li><li class="mission"><span class="mission-tete" aria-hidden="true"><svg class="picto mission-picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 10 H34 V20 H8 Z"/><path d="M34 15 H40 V27 H22 V32"/><path d="M19 32 H25 V42 H19 Z"/></svg><span class="mission-n">02</span></span><h3>Suivi des travaux et de l&#39;entretien</h3><p>Les travaux avancent, l&#39;entretien est fait : nous suivons.</p></li><li class="mission"><span class="mission-tete" aria-hidden="true"><svg class="picto mission-picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M4 24 C12 12 36 12 44 24 C36 36 12 36 4 24 Z"/><path d="M24 24 m-6 0 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0"/></svg><span class="mission-n">03</span></span><h3>Visites de contrôle</h3><p>Nous passons voir le bien, loué ou vide.</p></li><li class="mission"><span class="mission-tete" aria-hidden="true"><svg class="picto mission-picto" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 16 H36"/><path d="M30 10 L36 16 L30 22"/><path d="M40 32 H12"/><path d="M18 26 L12 32 L18 38"/></svg><span class="mission-n">04</span></span><h3>Changements d&#39;occupants</h3><p>Un départ, une arrivée : nous vous assistons.</p></li>
   </ol>
 </section>
 <section class="sv-investir" id="investir">

@@ -72,7 +72,7 @@ export default (c) => {
   </form>
 </section>
 
-<section class="agrement fond-marine" id="agrement">
+<section class="agrement fond-pierre" id="agrement">
   <svg class="agrement-maison" viewBox="0 0 40 40" aria-hidden="true" data-fx="trace"><path d="M4 19 L20 5 L36 19"/><path d="M10 14 V35 H30 V14"/><path d="M17 35 V26 H23 V35"/></svg>
   <div>
     <h2 data-anime="mots">${c.t('contact.ipi.titre')}</h2>

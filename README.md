@@ -1,4 +1,4 @@
-# E-mmo · maquette (v2)
+# E-mmo · maquette (v3)
 
 Maquette du nouveau site d'E-mmo, agence immobilière agréée IPI à Bruxelles. Adresse : https://e-mmo-maquette.vercel.app
 
@@ -28,8 +28,7 @@ Pages : accueil, services, honoraires, conseils, contact, page introuvable (404)
 ## Crédits
 
 - Illustrations générées (Grok) : clé dans la porte, trousseau, stylo et tampon, journaux, caisse à outils, cartons, clé tendue, mètre pliant, tableau à clés. Chacune porte la mention « Illustration générée » : à garder sur le site final.
-- Vignettes des articles : images du blog actuel (banque d'images Wix), à remplacer par des images dont l'agence a les droits si besoin.
-- Façade, plan du quartier, affiches « À vendre / À louer », cachet IPI : dessinés en code.
+- Façade, plan du quartier, affiches « À vendre / À louer », cachet IPI, pictogrammes des articles et des missions : dessinés en code. Les photos de banque d'images du blog actuel ne sont plus utilisées.
 - Polices : Gloock et Schibsted Grotesk (licence SIL Open Font License), hébergées avec le site.
 
 ## À la mise en ligne définitive
